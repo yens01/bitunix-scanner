@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-11-28T21:41:19.293456+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "AKEUSDT",
+      "score": 71,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 4.94,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 0.001146,
+      "volume_ratio": 2.65,
+      "breakout_pct": -0.69,
+      "range_width_pct": 7.95,
+      "change_24h_pct": 7.12,
+      "quote_volume_24h": 5460424.964297,
+      "resistance": 0.001154,
+      "candle_open_ms": 1795900500000
+    }
+  ]
+}
