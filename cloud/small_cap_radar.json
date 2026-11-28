@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-11-28T20:46:15.145718+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "KORUUSDT",
+      "score": 77,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 6.06,
+      "reference_stop": 6.01,
+      "reference_target": 6.16,
+      "reference_rr": 2,
+      "risk_pct": 0.83,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 6.04,
+      "volume_ratio": 2.83,
+      "breakout_pct": -0.33,
+      "range_width_pct": 2.02,
+      "change_24h_pct": 0.17,
+      "quote_volume_24h": 2100698.6551,
+      "resistance": 6.06,
+      "candle_open_ms": 1795897800000
+    },
+    {
+      "symbol": "HBARUSDT",
+      "score": 61,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.05248,
+      "reference_stop": 0.05208,
+      "reference_target": 0.05328,
+      "reference_rr": 2,
+      "risk_pct": 0.76,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.05209,
+      "volume_ratio": 2.73,
+      "breakout_pct": -0.74,
+      "range_width_pct": 1.08,
+      "change_24h_pct": -3.8,
+      "quote_volume_24h": 2079493.35941,
+      "resistance": 0.05248,
+      "candle_open_ms": 1795897800000
+    }
+  ]
+}
