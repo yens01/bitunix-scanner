@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-11-28T21:05:51.596251+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ANTHROPICUSDT",
+      "score": 66,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 92.08,
+      "reference_stop": 91.33,
+      "reference_target": 93.58,
+      "reference_rr": 2,
+      "risk_pct": 0.81,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 91.92,
+      "volume_ratio": 1.6,
+      "breakout_pct": -0.17,
+      "range_width_pct": 0.89,
+      "change_24h_pct": 0.38,
+      "quote_volume_24h": 3546755.6193,
+      "resistance": 92.08,
+      "candle_open_ms": 1795898700000
+    },
+    {
+      "symbol": "VVVUSDT",
+      "score": 63,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 26.736,
+      "reference_stop": 26.282,
+      "reference_target": 27.644,
+      "reference_rr": 2,
+      "risk_pct": 1.7,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 26.462,
+      "volume_ratio": 1.69,
+      "breakout_pct": -1.02,
+      "range_width_pct": 2.44,
+      "change_24h_pct": 1.01,
+      "quote_volume_24h": 1686190.69022,
+      "resistance": 26.736,
+      "candle_open_ms": 1795898700000
+    }
+  ]
+}
