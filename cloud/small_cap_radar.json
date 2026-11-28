@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-11-28T19:55:49.272695+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "XAGUSDT",
+      "score": 81,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 0.25,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 43.79,
+      "volume_ratio": 4.98,
+      "breakout_pct": -0.05,
+      "range_width_pct": 0.3,
+      "change_24h_pct": -0.05,
+      "quote_volume_24h": 3559036.90865,
+      "resistance": 43.81,
+      "candle_open_ms": 1795894200000
+    },
+    {
+      "symbol": "INITUSDT",
+      "score": 77,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.09449,
+      "volume_ratio": 2.97,
+      "breakout_pct": 0.72,
+      "range_width_pct": 12.82,
+      "change_24h_pct": 3.11,
+      "quote_volume_24h": 3029658.43964,
+      "resistance": 0.09381,
+      "candle_open_ms": 1795894200000
+    }
+  ]
+}
