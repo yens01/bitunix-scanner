@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-11-29T10:56:01.107815+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SKHYNIXUSDT",
+      "score": 74,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 857.46,
+      "reference_stop": 840.7,
+      "reference_target": 890.98,
+      "reference_rr": 2,
+      "risk_pct": 1.95,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 849.44,
+      "volume_ratio": 2.26,
+      "breakout_pct": -0.94,
+      "range_width_pct": 1.99,
+      "change_24h_pct": 1.5,
+      "quote_volume_24h": 5425425.2256,
+      "resistance": 857.46,
+      "candle_open_ms": 1795948200000
+    }
+  ]
+}
