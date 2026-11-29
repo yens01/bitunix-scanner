@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-11-29T05:31:05.279142+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "PORTALUSDT",
+      "score": 84,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.01604,
+      "volume_ratio": 2.32,
+      "breakout_pct": 2.23,
+      "range_width_pct": 7.17,
+      "change_24h_pct": -3.3,
+      "quote_volume_24h": 5597385.325122,
+      "resistance": 0.01569,
+      "candle_open_ms": 1795929300000
+    },
+    {
+      "symbol": "TAOUSDT",
+      "score": 69,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 181.91,
+      "reference_stop": 180.24,
+      "reference_target": 185.25,
+      "reference_rr": 2,
+      "risk_pct": 0.92,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 180.52,
+      "volume_ratio": 2.79,
+      "breakout_pct": -0.76,
+      "range_width_pct": 0.93,
+      "change_24h_pct": -2.72,
+      "quote_volume_24h": 2772486.63357,
+      "resistance": 181.91,
+      "candle_open_ms": 1795929300000
+    }
+  ]
+}
