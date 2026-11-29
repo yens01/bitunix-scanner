@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-11-29T05:11:14.165481+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ARIAUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.35584,
+      "volume_ratio": 8.31,
+      "breakout_pct": 1.74,
+      "range_width_pct": 3.03,
+      "change_24h_pct": 9.24,
+      "quote_volume_24h": 1329669.24434,
+      "resistance": 0.34977,
+      "candle_open_ms": 1795927500000
+    },
+    {
+      "symbol": "SOXLUSDT",
+      "score": 66,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 37.06,
+      "reference_stop": 36.66,
+      "reference_target": 37.86,
+      "reference_rr": 2,
+      "risk_pct": 1.08,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 36.84,
+      "volume_ratio": 1.62,
+      "breakout_pct": -0.59,
+      "range_width_pct": 2.6,
+      "change_24h_pct": 2.1,
+      "quote_volume_24h": 6672369.6425,
+      "resistance": 37.06,
+      "candle_open_ms": 1795927500000
+    }
+  ]
+}
