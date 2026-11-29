@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-11-29T00:06:03.784355+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ONDOUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.2866,
+      "volume_ratio": 21.55,
+      "breakout_pct": 1.52,
+      "range_width_pct": 2.1,
+      "change_24h_pct": 1.11,
+      "quote_volume_24h": 2313031.60817,
+      "resistance": 0.2823,
+      "candle_open_ms": 1795909500000
+    },
+    {
+      "symbol": "SPCXUSDT",
+      "score": 93,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 0.12,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 132.61,
+      "volume_ratio": 3.23,
+      "breakout_pct": 0.08,
+      "range_width_pct": 0.26,
+      "change_24h_pct": 0.04,
+      "quote_volume_24h": 2109974.612,
+      "resistance": 132.51,
+      "candle_open_ms": 1795909500000
+    }
+  ]
+}
