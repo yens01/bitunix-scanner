@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-11-29T10:21:03.644860+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "THEUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.03492,
+      "volume_ratio": 8.25,
+      "breakout_pct": 5.05,
+      "range_width_pct": 13.6,
+      "change_24h_pct": 29.33,
+      "quote_volume_24h": 2132604.457909,
+      "resistance": 0.03324,
+      "candle_open_ms": 1795946400000
+    },
+    {
+      "symbol": "INITUSDT",
+      "score": 67,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 4.55,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 0.09036,
+      "volume_ratio": 1.75,
+      "breakout_pct": 0.24,
+      "range_width_pct": 6.26,
+      "change_24h_pct": -0.75,
+      "quote_volume_24h": 1901777.44399,
+      "resistance": 0.09014,
+      "candle_open_ms": 1795946400000
+    }
+  ]
+}
