@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-11-30T10:56:09.779305+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "PARTIUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.04326,
+      "volume_ratio": 14.17,
+      "breakout_pct": 2.71,
+      "range_width_pct": 7.94,
+      "change_24h_pct": 8.46,
+      "quote_volume_24h": 936936.84147,
+      "resistance": 0.04212,
+      "candle_open_ms": 1796034600000
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "score": 89,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.2787,
+      "reference_stop": 0.2723,
+      "reference_target": 0.2915,
+      "reference_rr": 2,
+      "risk_pct": 2.3,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.2754,
+      "volume_ratio": 5.56,
+      "breakout_pct": -1.18,
+      "range_width_pct": 2.35,
+      "change_24h_pct": 2.67,
+      "quote_volume_24h": 4132949.11572,
+      "resistance": 0.2787,
+      "candle_open_ms": 1796034600000
+    }
+  ]
+}
