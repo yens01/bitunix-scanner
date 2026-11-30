@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-11-30T02:46:18.923404+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "BLESSUSDT",
+      "score": 65,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.014057,
+      "reference_stop": 0.013585,
+      "reference_target": 0.015001,
+      "reference_rr": 2,
+      "risk_pct": 3.36,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.014015,
+      "volume_ratio": 1.5,
+      "breakout_pct": -0.3,
+      "range_width_pct": 7.97,
+      "change_24h_pct": 0.34,
+      "quote_volume_24h": 3585560.384196,
+      "resistance": 0.014057,
+      "candle_open_ms": 1796005800000
+    },
+    {
+      "symbol": "THEUSDT",
+      "score": 60,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 5.93,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 0.02949,
+      "volume_ratio": 2.06,
+      "breakout_pct": -0.61,
+      "range_width_pct": 7.77,
+      "change_24h_pct": -2.29,
+      "quote_volume_24h": 2358317.840759,
+      "resistance": 0.02967,
+      "candle_open_ms": 1796005800000
+    }
+  ]
+}
