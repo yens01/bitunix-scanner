@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-11-30T10:51:27.400095+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ONDOUSDT",
+      "score": 89,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.2787,
+      "reference_stop": 0.2723,
+      "reference_target": 0.2915,
+      "reference_rr": 2,
+      "risk_pct": 2.3,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.2754,
+      "volume_ratio": 5.56,
+      "breakout_pct": -1.18,
+      "range_width_pct": 2.35,
+      "change_24h_pct": 2.38,
+      "quote_volume_24h": 4136085.2955,
+      "resistance": 0.2787,
+      "candle_open_ms": 1796034600000
+    }
+  ]
+}
