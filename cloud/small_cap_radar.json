@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-11-30T17:26:20.756215+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "TRUMPUSDT",
+      "score": 88,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.738,
+      "volume_ratio": 5.65,
+      "breakout_pct": 3.65,
+      "range_width_pct": 3.79,
+      "change_24h_pct": 2.76,
+      "quote_volume_24h": 6079140.50197,
+      "resistance": 0.712,
+      "candle_open_ms": 1796058000000
+    },
+    {
+      "symbol": "MUUSDT",
+      "score": 76,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 695.58,
+      "reference_stop": 685.48,
+      "reference_target": 715.78,
+      "reference_rr": 2,
+      "risk_pct": 1.45,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 698.34,
+      "volume_ratio": 1.54,
+      "breakout_pct": 0.4,
+      "range_width_pct": 4.07,
+      "change_24h_pct": 4.96,
+      "quote_volume_24h": 10828939.7998,
+      "resistance": 695.58,
+      "candle_open_ms": 1796058000000
+    }
+  ]
+}
