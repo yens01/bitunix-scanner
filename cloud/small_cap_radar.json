@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-01T08:56:27.391945+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ACEUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.08284,
+      "volume_ratio": 12.04,
+      "breakout_pct": 5.61,
+      "range_width_pct": 5.32,
+      "change_24h_pct": 10.71,
+      "quote_volume_24h": 690790.3119189,
+      "resistance": 0.07844,
+      "candle_open_ms": 1796113800000
+    },
+    {
+      "symbol": "MYXUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.04477,
+      "volume_ratio": 10.1,
+      "breakout_pct": 8.72,
+      "range_width_pct": 12.27,
+      "change_24h_pct": 21.44,
+      "quote_volume_24h": 964116.16699,
+      "resistance": 0.04118,
+      "candle_open_ms": 1796113800000
+    }
+  ]
+}
