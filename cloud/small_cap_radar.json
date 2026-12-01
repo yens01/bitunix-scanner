@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-01T22:36:17.008658+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "CLUSDT",
+      "score": 89,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 86.55,
+      "reference_stop": 86.21,
+      "reference_target": 87.23,
+      "reference_rr": 2,
+      "risk_pct": 0.39,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 86.39,
+      "volume_ratio": 4.81,
+      "breakout_pct": -0.18,
+      "range_width_pct": 0.69,
+      "change_24h_pct": 4.45,
+      "quote_volume_24h": 19357141.269,
+      "resistance": 86.55,
+      "candle_open_ms": 1796163300000
+    }
+  ]
+}
