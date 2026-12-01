@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-01T21:21:04.297791+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SKHYUSDT",
+      "score": 66,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 134.91,
+      "reference_stop": 133.25,
+      "reference_target": 138.23,
+      "reference_rr": 2,
+      "risk_pct": 1.23,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 133.44,
+      "volume_ratio": 1.58,
+      "breakout_pct": -1.09,
+      "range_width_pct": 1.79,
+      "change_24h_pct": 4.11,
+      "quote_volume_24h": 13686107.3134,
+      "resistance": 134.91,
+      "candle_open_ms": 1796158800000
+    },
+    {
+      "symbol": "SKHYNIXUSDT",
+      "score": 65,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 981.79,
+      "reference_stop": 971.58,
+      "reference_target": 1002.21,
+      "reference_rr": 2,
+      "risk_pct": 1.04,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 972.66,
+      "volume_ratio": 1.54,
+      "breakout_pct": -0.93,
+      "range_width_pct": 1.91,
+      "change_24h_pct": 3.76,
+      "quote_volume_24h": 105940663.9302,
+      "resistance": 981.79,
+      "candle_open_ms": 1796158800000
+    }
+  ]
+}
