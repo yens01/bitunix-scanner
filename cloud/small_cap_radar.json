@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-01T19:31:23.100190+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ZECUSDT",
+      "score": 75,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 873.88,
+      "volume_ratio": 2.45,
+      "breakout_pct": 1.03,
+      "range_width_pct": 4.03,
+      "change_24h_pct": 13.49,
+      "quote_volume_24h": 79813792.63514,
+      "resistance": 865.0,
+      "candle_open_ms": 1796152500000
+    },
+    {
+      "symbol": "PYTHUSDT",
+      "score": 73,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.04934,
+      "volume_ratio": 2.05,
+      "breakout_pct": 0.45,
+      "range_width_pct": 3.94,
+      "change_24h_pct": 11.48,
+      "quote_volume_24h": 553168.18646,
+      "resistance": 0.04912,
+      "candle_open_ms": 1796152500000
+    }
+  ]
+}
