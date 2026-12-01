@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-01T06:56:33.111801+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SOXSUSDT",
+      "score": 63,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 4.23,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 49.0,
+      "volume_ratio": 2.03,
+      "breakout_pct": -0.41,
+      "range_width_pct": 9.38,
+      "change_24h_pct": 0.12,
+      "quote_volume_24h": 41532889.0264,
+      "resistance": 49.2,
+      "candle_open_ms": 1796106600000
+    }
+  ]
+}
