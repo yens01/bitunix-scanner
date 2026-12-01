@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-01T14:26:12.906782+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "CLUSDT",
+      "score": 83,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 85.86,
+      "volume_ratio": 4.53,
+      "breakout_pct": 1.6,
+      "range_width_pct": 2.03,
+      "change_24h_pct": 0.88,
+      "quote_volume_24h": 16333006.49,
+      "resistance": 84.51,
+      "candle_open_ms": 1796133600000
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "score": 80,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.836,
+      "volume_ratio": 3.7,
+      "breakout_pct": 2.7,
+      "range_width_pct": 5.99,
+      "change_24h_pct": 18.91,
+      "quote_volume_24h": 9827655.604,
+      "resistance": 0.814,
+      "candle_open_ms": 1796133600000
+    }
+  ]
+}
