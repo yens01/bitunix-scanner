@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-01T06:01:20.567450+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "BERAUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.0851,
+      "volume_ratio": 10.6,
+      "breakout_pct": 5.71,
+      "range_width_pct": 11.65,
+      "change_24h_pct": 20.79,
+      "quote_volume_24h": 1054637.02426,
+      "resistance": 0.0805,
+      "candle_open_ms": 1796103900000
+    }
+  ]
+}
