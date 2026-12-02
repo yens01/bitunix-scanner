@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-02T01:51:09.443961+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ACEUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.08885,
+      "volume_ratio": 7.71,
+      "breakout_pct": 2.15,
+      "range_width_pct": 7.18,
+      "change_24h_pct": 16.76,
+      "quote_volume_24h": 1250440.7922616,
+      "resistance": 0.08698,
+      "candle_open_ms": 1796175000000
+    },
+    {
+      "symbol": "SAMSUNGUSDT",
+      "score": 75,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 150.72,
+      "volume_ratio": 2.57,
+      "breakout_pct": 0.16,
+      "range_width_pct": 2.81,
+      "change_24h_pct": 2.85,
+      "quote_volume_24h": 4309187.4787,
+      "resistance": 150.48,
+      "candle_open_ms": 1796175000000
+    }
+  ]
+}
