@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-02T05:31:09.545201+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "CLUSDT",
+      "score": 89,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 0.18,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 87.02,
+      "volume_ratio": 2.6,
+      "breakout_pct": 0.16,
+      "range_width_pct": 0.79,
+      "change_24h_pct": 3.66,
+      "quote_volume_24h": 19169818.042,
+      "resistance": 86.88,
+      "candle_open_ms": 1796188500000
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "score": 68,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 0.3,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 3608.17,
+      "volume_ratio": 1.54,
+      "breakout_pct": 0.2,
+      "range_width_pct": 0.94,
+      "change_24h_pct": -0.52,
+      "quote_volume_24h": 6322818.85409,
+      "resistance": 3601.0,
+      "candle_open_ms": 1796188500000
+    }
+  ]
+}
