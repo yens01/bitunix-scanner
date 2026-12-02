@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-02T04:51:19.930128+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "VANAUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.8608,
+      "volume_ratio": 12.93,
+      "breakout_pct": 12.92,
+      "range_width_pct": 10.17,
+      "change_24h_pct": 39.01,
+      "quote_volume_24h": 11392512.567382,
+      "resistance": 0.7623,
+      "candle_open_ms": 1796185800000
+    },
+    {
+      "symbol": "BERAUSDT",
+      "score": 79,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.0851,
+      "volume_ratio": 3.42,
+      "breakout_pct": 3.53,
+      "range_width_pct": 5.12,
+      "change_24h_pct": 5.9,
+      "quote_volume_24h": 3358965.72253,
+      "resistance": 0.0822,
+      "candle_open_ms": 1796185800000
+    }
+  ]
+}
