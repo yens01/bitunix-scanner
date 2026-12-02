@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-02T18:31:47.352350+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "MARSCOINUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.0424,
+      "volume_ratio": 9.84,
+      "breakout_pct": 4.23,
+      "range_width_pct": 15.9,
+      "change_24h_pct": 21.84,
+      "quote_volume_24h": 774578.78285,
+      "resistance": 0.04068,
+      "candle_open_ms": 1796235300000
+    },
+    {
+      "symbol": "BTWUSDT",
+      "score": 81,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 2.4801,
+      "volume_ratio": 3.94,
+      "breakout_pct": 2.23,
+      "range_width_pct": 13.57,
+      "change_24h_pct": 3.06,
+      "quote_volume_24h": 7466525.2187,
+      "resistance": 2.426,
+      "candle_open_ms": 1796235300000
+    }
+  ]
+}
