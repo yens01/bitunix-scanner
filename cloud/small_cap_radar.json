@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-02T02:36:14.055399+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "PORTALUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.01402,
+      "volume_ratio": 8.25,
+      "breakout_pct": 3.39,
+      "range_width_pct": 5.77,
+      "change_24h_pct": 8.95,
+      "quote_volume_24h": 920194.911838,
+      "resistance": 0.01356,
+      "candle_open_ms": 1796177700000
+    },
+    {
+      "symbol": "ACEUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.08727,
+      "volume_ratio": 7.35,
+      "breakout_pct": 0.33,
+      "range_width_pct": 7.18,
+      "change_24h_pct": 11.77,
+      "quote_volume_24h": 1334637.0706027,
+      "resistance": 0.08698,
+      "candle_open_ms": 1796177700000
+    }
+  ]
+}
