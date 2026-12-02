@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-02T19:46:11.643562+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "HYPEUSDT",
+      "score": 81,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 67.727,
+      "reference_stop": 65.82,
+      "reference_target": 71.541,
+      "reference_rr": 2,
+      "risk_pct": 2.82,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 67.298,
+      "volume_ratio": 12.76,
+      "breakout_pct": -0.63,
+      "range_width_pct": 2.9,
+      "change_24h_pct": -2.52,
+      "quote_volume_24h": 36501192.69569,
+      "resistance": 67.727,
+      "candle_open_ms": 1796239800000
+    }
+  ]
+}
