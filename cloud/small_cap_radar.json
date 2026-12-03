@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-03T22:51:04.759088+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "INITUSDT",
+      "score": 85,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.11351,
+      "volume_ratio": 2.48,
+      "breakout_pct": 5.7,
+      "range_width_pct": 8.61,
+      "change_24h_pct": 16.02,
+      "quote_volume_24h": 893690.04594,
+      "resistance": 0.10739,
+      "candle_open_ms": 1796337000000
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "score": 69,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 6.02,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 0.8898,
+      "volume_ratio": 1.56,
+      "breakout_pct": 0.14,
+      "range_width_pct": 10.47,
+      "change_24h_pct": 3.69,
+      "quote_volume_24h": 23454463.793849,
+      "resistance": 0.8886,
+      "candle_open_ms": 1796337000000
+    }
+  ]
+}
