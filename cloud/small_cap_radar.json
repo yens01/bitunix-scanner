@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-03T05:16:04.025036+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "MUUUSDT",
+      "score": 88,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 14.04,
+      "volume_ratio": 5.67,
+      "breakout_pct": 0.0,
+      "range_width_pct": 9.01,
+      "change_24h_pct": 7.59,
+      "quote_volume_24h": 5029795.4539,
+      "resistance": 14.04,
+      "candle_open_ms": 1796274000000
+    },
+    {
+      "symbol": "KORUUSDT",
+      "score": 80,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 8.58,
+      "volume_ratio": 3.86,
+      "breakout_pct": 0.12,
+      "range_width_pct": 13.66,
+      "change_24h_pct": 10.72,
+      "quote_volume_24h": 29556255.1905,
+      "resistance": 8.57,
+      "candle_open_ms": 1796274000000
+    }
+  ]
+}
