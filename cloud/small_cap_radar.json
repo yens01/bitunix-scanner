@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-03T08:11:25.476929+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "XAGUSDT",
+      "score": 68,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 46.33,
+      "reference_stop": 45.62,
+      "reference_target": 47.75,
+      "reference_rr": 2,
+      "risk_pct": 1.53,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 45.76,
+      "volume_ratio": 1.73,
+      "breakout_pct": -1.23,
+      "range_width_pct": 2.41,
+      "change_24h_pct": 4.83,
+      "quote_volume_24h": 32537824.87543,
+      "resistance": 46.33,
+      "candle_open_ms": 1796283900000
+    }
+  ]
+}
