@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-03T13:56:29.035822+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ZECUSDT",
+      "score": 67,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 5.94,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 754.32,
+      "volume_ratio": 1.99,
+      "breakout_pct": 2.44,
+      "range_width_pct": 7.86,
+      "change_24h_pct": -5.56,
+      "quote_volume_24h": 108790834.03191,
+      "resistance": 736.36,
+      "candle_open_ms": 1796304600000
+    },
+    {
+      "symbol": "XAGUSDT",
+      "score": 65,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 46.75,
+      "reference_stop": 46.14,
+      "reference_target": 47.97,
+      "reference_rr": 2,
+      "risk_pct": 1.3,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 46.22,
+      "volume_ratio": 1.54,
+      "breakout_pct": -1.13,
+      "range_width_pct": 3.16,
+      "change_24h_pct": 3.22,
+      "quote_volume_24h": 38080752.57906,
+      "resistance": 46.75,
+      "candle_open_ms": 1796304600000
+    }
+  ]
+}
