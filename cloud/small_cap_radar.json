@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-04T10:11:07.335482+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ALGOUSDT",
+      "score": 87,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 5.07,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 0.10174,
+      "volume_ratio": 3.07,
+      "breakout_pct": 0.43,
+      "range_width_pct": 7.49,
+      "change_24h_pct": 7.08,
+      "quote_volume_24h": 20942951.247234,
+      "resistance": 0.1013,
+      "candle_open_ms": 1796377500000
+    },
+    {
+      "symbol": "IDOLUSDT",
+      "score": 79,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.025142,
+      "volume_ratio": 3.56,
+      "breakout_pct": 4.27,
+      "range_width_pct": 11.48,
+      "change_24h_pct": 27.77,
+      "quote_volume_24h": 592304.144433,
+      "resistance": 0.024112,
+      "candle_open_ms": 1796377500000
+    }
+  ]
+}
