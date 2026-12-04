@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-04T12:01:47.367579+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "GOOGLUSDT",
+      "score": 76,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 288.71,
+      "reference_stop": 286.91,
+      "reference_target": 292.31,
+      "reference_rr": 2,
+      "risk_pct": 0.62,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 289.17,
+      "volume_ratio": 1.52,
+      "breakout_pct": 0.16,
+      "range_width_pct": 1.56,
+      "change_24h_pct": 0.81,
+      "quote_volume_24h": 7031908.6956,
+      "resistance": 288.71,
+      "candle_open_ms": 1796384700000
+    }
+  ]
+}
