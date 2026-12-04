@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-04T23:46:23.383888+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "UVXYUSDT",
+      "score": 83,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 20.14,
+      "volume_ratio": 4.46,
+      "breakout_pct": 0.6,
+      "range_width_pct": 10.98,
+      "change_24h_pct": 12.47,
+      "quote_volume_24h": 746927.2167,
+      "resistance": 20.02,
+      "candle_open_ms": 1796427000000
+    },
+    {
+      "symbol": "SOXSUSDT",
+      "score": 77,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 48.3,
+      "volume_ratio": 3.0,
+      "breakout_pct": 1.34,
+      "range_width_pct": 10.22,
+      "change_24h_pct": 23.91,
+      "quote_volume_24h": 51845278.5948,
+      "resistance": 47.66,
+      "candle_open_ms": 1796427000000
+    }
+  ]
+}
