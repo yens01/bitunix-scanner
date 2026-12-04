@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-04T08:56:11.825287+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "TSLAUSDT",
+      "score": 67,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 417.4,
+      "reference_stop": 413.52,
+      "reference_target": 425.16,
+      "reference_rr": 2,
+      "risk_pct": 0.93,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 415.0,
+      "volume_ratio": 2.32,
+      "breakout_pct": -0.57,
+      "range_width_pct": 1.02,
+      "change_24h_pct": -2.25,
+      "quote_volume_24h": 11248857.1806,
+      "resistance": 417.4,
+      "candle_open_ms": 1796373000000
+    }
+  ]
+}
