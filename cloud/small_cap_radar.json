@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-04T16:56:20.421421+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "BTWUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 2.6739,
+      "volume_ratio": 10.14,
+      "breakout_pct": 3.66,
+      "range_width_pct": 10.72,
+      "change_24h_pct": 19.48,
+      "quote_volume_24h": 5576710.6002,
+      "resistance": 2.5795,
+      "candle_open_ms": 1796401800000
+    },
+    {
+      "symbol": "QNTXUSDT",
+      "score": 83,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 60.2,
+      "volume_ratio": 2.03,
+      "breakout_pct": 4.08,
+      "range_width_pct": 11.66,
+      "change_24h_pct": 13.22,
+      "quote_volume_24h": 2346908.4901,
+      "resistance": 57.84,
+      "candle_open_ms": 1796401800000
+    }
+  ]
+}
