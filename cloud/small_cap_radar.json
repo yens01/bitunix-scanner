@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-04T12:26:15.462258+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "GOOGLUSDT",
+      "score": 77,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 289.18,
+      "reference_stop": 286.91,
+      "reference_target": 293.72,
+      "reference_rr": 2,
+      "risk_pct": 0.78,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 290.21,
+      "volume_ratio": 1.57,
+      "breakout_pct": 0.36,
+      "range_width_pct": 1.73,
+      "change_24h_pct": 0.93,
+      "quote_volume_24h": 6927524.2357,
+      "resistance": 289.18,
+      "candle_open_ms": 1796385600000
+    },
+    {
+      "symbol": "MUUUSDT",
+      "score": 67,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 13.78,
+      "reference_stop": 13.36,
+      "reference_target": 14.62,
+      "reference_rr": 2,
+      "risk_pct": 3.05,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 13.67,
+      "volume_ratio": 1.7,
+      "breakout_pct": -0.8,
+      "range_width_pct": 4.79,
+      "change_24h_pct": 0.22,
+      "quote_volume_24h": 7747293.5211,
+      "resistance": 13.78,
+      "candle_open_ms": 1796385600000
+    }
+  ]
+}
