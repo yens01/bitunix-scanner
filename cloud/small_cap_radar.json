@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-04T04:11:16.793783+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "BIGTIMEUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.004416,
+      "volume_ratio": 44.18,
+      "breakout_pct": 10.73,
+      "range_width_pct": 4.64,
+      "change_24h_pct": 10.32,
+      "quote_volume_24h": 891349.440842,
+      "resistance": 0.003988,
+      "candle_open_ms": 1796355900000
+    },
+    {
+      "symbol": "SOXSUSDT",
+      "score": 81,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 43.39,
+      "volume_ratio": 3.95,
+      "breakout_pct": 3.46,
+      "range_width_pct": 13.11,
+      "change_24h_pct": 3.49,
+      "quote_volume_24h": 60234162.489,
+      "resistance": 41.94,
+      "candle_open_ms": 1796355900000
+    }
+  ]
+}
