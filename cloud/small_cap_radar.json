@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-05T15:36:23.108552+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ALGOUSDT",
+      "score": 80,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.1168,
+      "volume_ratio": 3.83,
+      "breakout_pct": 7.57,
+      "range_width_pct": 11.02,
+      "change_24h_pct": 16.59,
+      "quote_volume_24h": 14445940.881514,
+      "resistance": 0.10858,
+      "candle_open_ms": 1796483700000
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "score": 68,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 134.48,
+      "reference_stop": 132.4,
+      "reference_target": 138.64,
+      "reference_rr": 2,
+      "risk_pct": 1.55,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 132.48,
+      "volume_ratio": 3.03,
+      "breakout_pct": -1.49,
+      "range_width_pct": 3.05,
+      "change_24h_pct": -3.47,
+      "quote_volume_24h": 27763188.4323,
+      "resistance": 134.48,
+      "candle_open_ms": 1796483700000
+    }
+  ]
+}
