@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-05T12:01:53.084639+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "QQQUSDT",
+      "score": 62,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 653.83,
+      "reference_stop": 649.62,
+      "reference_target": 662.25,
+      "reference_rr": 2,
+      "risk_pct": 0.64,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 652.04,
+      "volume_ratio": 1.95,
+      "breakout_pct": -0.27,
+      "range_width_pct": 0.86,
+      "change_24h_pct": -1.42,
+      "quote_volume_24h": 14320256.5874,
+      "resistance": 653.83,
+      "candle_open_ms": 1796471100000
+    },
+    {
+      "symbol": "SNDKUSDT",
+      "score": 62,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 102.66,
+      "reference_stop": 100.58,
+      "reference_target": 106.82,
+      "reference_rr": 2,
+      "risk_pct": 2.03,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 102.14,
+      "volume_ratio": 1.92,
+      "breakout_pct": -0.51,
+      "range_width_pct": 2.65,
+      "change_24h_pct": 5.88,
+      "quote_volume_24h": 93312664.3513,
+      "resistance": 102.66,
+      "candle_open_ms": 1796471100000
+    }
+  ]
+}
