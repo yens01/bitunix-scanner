@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-05T10:25:57.015540+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "IDOLUSDT",
+      "score": 87,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.021567,
+      "volume_ratio": 2.93,
+      "breakout_pct": 7.02,
+      "range_width_pct": 13.24,
+      "change_24h_pct": -12.83,
+      "quote_volume_24h": 2882308.404012,
+      "resistance": 0.020153,
+      "candle_open_ms": 1796464800000
+    },
+    {
+      "symbol": "XAGUSDT",
+      "score": 65,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 46.41,
+      "reference_stop": 46.18,
+      "reference_target": 46.87,
+      "reference_rr": 2,
+      "risk_pct": 0.5,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 46.28,
+      "volume_ratio": 2.15,
+      "breakout_pct": -0.28,
+      "range_width_pct": 0.5,
+      "change_24h_pct": 6.37,
+      "quote_volume_24h": 26827812.25487,
+      "resistance": 46.41,
+      "candle_open_ms": 1796464800000
+    }
+  ]
+}
