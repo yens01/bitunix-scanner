@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-05T17:16:24.541444+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "NVDAUSDT",
+      "score": 74,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 134.46,
+      "reference_stop": 131.79,
+      "reference_target": 139.8,
+      "reference_rr": 2,
+      "risk_pct": 1.99,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 132.89,
+      "volume_ratio": 3.64,
+      "breakout_pct": -1.17,
+      "range_width_pct": 3.03,
+      "change_24h_pct": -4.53,
+      "quote_volume_24h": 24805409.0853,
+      "resistance": 134.46,
+      "candle_open_ms": 1796490000000
+    }
+  ]
+}
