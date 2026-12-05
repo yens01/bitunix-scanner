@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-05T01:06:30.701143+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SPCXUSDT",
+      "score": 74,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 132.66,
+      "reference_stop": 129.23,
+      "reference_target": 139.52,
+      "reference_rr": 2,
+      "risk_pct": 2.59,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 130.87,
+      "volume_ratio": 4.25,
+      "breakout_pct": -1.35,
+      "range_width_pct": 2.65,
+      "change_24h_pct": -6.85,
+      "quote_volume_24h": 17663670.7935,
+      "resistance": 132.66,
+      "candle_open_ms": 1796431500000
+    },
+    {
+      "symbol": "CLUSDT",
+      "score": 68,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 83.38,
+      "reference_stop": 82.76,
+      "reference_target": 84.62,
+      "reference_rr": 2,
+      "risk_pct": 0.74,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 82.78,
+      "volume_ratio": 2.45,
+      "breakout_pct": -0.72,
+      "range_width_pct": 1.46,
+      "change_24h_pct": -2.27,
+      "quote_volume_24h": 14837815.065,
+      "resistance": 83.38,
+      "candle_open_ms": 1796431500000
+    }
+  ]
+}
