@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-05T22:26:09.290858+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ZENUSDT",
+      "score": 98,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 3.226,
+      "volume_ratio": 5.87,
+      "breakout_pct": 0.59,
+      "range_width_pct": 13.36,
+      "change_24h_pct": -8.47,
+      "quote_volume_24h": 509126.7351,
+      "resistance": 3.207,
+      "candle_open_ms": 1796508000000
+    },
+    {
+      "symbol": "HBARUSDT",
+      "score": 86,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.04999,
+      "volume_ratio": 2.83,
+      "breakout_pct": 6.09,
+      "range_width_pct": 12.73,
+      "change_24h_pct": 8.55,
+      "quote_volume_24h": 7804577.60354,
+      "resistance": 0.04712,
+      "candle_open_ms": 1796508000000
+    }
+  ]
+}
