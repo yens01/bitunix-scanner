@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-05T18:05:58.576801+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ZKUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.005878,
+      "volume_ratio": 20.96,
+      "breakout_pct": 7.81,
+      "range_width_pct": 15.07,
+      "change_24h_pct": 10.98,
+      "quote_volume_24h": 908888.476421,
+      "resistance": 0.005452,
+      "candle_open_ms": 1796492700000
+    },
+    {
+      "symbol": "VVVUSDT",
+      "score": 75,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 24.388,
+      "volume_ratio": 2.62,
+      "breakout_pct": 1.3,
+      "range_width_pct": 12.36,
+      "change_24h_pct": 10.5,
+      "quote_volume_24h": 2190376.54406,
+      "resistance": 24.076,
+      "candle_open_ms": 1796492700000
+    }
+  ]
+}
