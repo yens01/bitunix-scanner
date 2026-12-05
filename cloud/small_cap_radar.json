@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-05T02:06:26.628084+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ANTHROPICUSDT",
+      "score": 68,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 128.19,
+      "reference_stop": 124.44,
+      "reference_target": 135.69,
+      "reference_rr": 2,
+      "risk_pct": 2.93,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 127.82,
+      "volume_ratio": 1.79,
+      "breakout_pct": -0.29,
+      "range_width_pct": 5.92,
+      "change_24h_pct": 2.99,
+      "quote_volume_24h": 80868977.3214,
+      "resistance": 128.19,
+      "candle_open_ms": 1796435100000
+    }
+  ]
+}
