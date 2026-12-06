@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-06T17:15:58.678485+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "KASUSDT",
+      "score": 88,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.0257,
+      "volume_ratio": 3.26,
+      "breakout_pct": 1.78,
+      "range_width_pct": 12.02,
+      "change_24h_pct": 24.81,
+      "quote_volume_24h": 765750.98932,
+      "resistance": 0.02525,
+      "candle_open_ms": 1796576400000
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "score": 84,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 3.7456,
+      "volume_ratio": 4.84,
+      "breakout_pct": 11.6,
+      "range_width_pct": 9.97,
+      "change_24h_pct": 34.77,
+      "quote_volume_24h": 2590399.5566,
+      "resistance": 3.3562,
+      "candle_open_ms": 1796576400000
+    }
+  ]
+}
