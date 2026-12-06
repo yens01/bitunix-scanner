@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-06T18:36:12.812359+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "APEUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.0381,
+      "volume_ratio": 8.7,
+      "breakout_pct": 1.6,
+      "range_width_pct": 5.34,
+      "change_24h_pct": 13.17,
+      "quote_volume_24h": 505480.3143,
+      "resistance": 0.0375,
+      "candle_open_ms": 1796580900000
+    }
+  ]
+}
