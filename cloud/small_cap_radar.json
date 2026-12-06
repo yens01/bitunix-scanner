@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-06T20:05:55.213971+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SOXLUSDT",
+      "score": 74,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 40.08,
+      "reference_stop": 39.52,
+      "reference_target": 41.2,
+      "reference_rr": 2,
+      "risk_pct": 1.4,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 40.16,
+      "volume_ratio": 2.01,
+      "breakout_pct": 0.2,
+      "range_width_pct": 4.05,
+      "change_24h_pct": 6.43,
+      "quote_volume_24h": 13854563.3891,
+      "resistance": 40.08,
+      "candle_open_ms": 1796586300000
+    },
+    {
+      "symbol": "MNTUSDT",
+      "score": 73,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.2798,
+      "volume_ratio": 2.02,
+      "breakout_pct": 0.58,
+      "range_width_pct": 6.35,
+      "change_24h_pct": 9.02,
+      "quote_volume_24h": 1366990.451216,
+      "resistance": 0.2782,
+      "candle_open_ms": 1796586300000
+    }
+  ]
+}
