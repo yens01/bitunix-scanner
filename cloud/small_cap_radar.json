@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-06T18:46:13.925625+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SOXLUSDT",
+      "score": 85,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 39.23,
+      "reference_stop": 38.76,
+      "reference_target": 40.17,
+      "reference_rr": 2,
+      "risk_pct": 1.2,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 39.8,
+      "volume_ratio": 2.25,
+      "breakout_pct": 1.45,
+      "range_width_pct": 5.68,
+      "change_24h_pct": 4.31,
+      "quote_volume_24h": 13206998.3508,
+      "resistance": 39.23,
+      "candle_open_ms": 1796581800000
+    }
+  ]
+}
