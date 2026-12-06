@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-06T22:06:08.919467+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "JASMYUSDT",
+      "score": 85,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.003064,
+      "volume_ratio": 2.58,
+      "breakout_pct": 2.3,
+      "range_width_pct": 12.89,
+      "change_24h_pct": 20.76,
+      "quote_volume_24h": 589585.394405,
+      "resistance": 0.002995,
+      "candle_open_ms": 1796593500000
+    },
+    {
+      "symbol": "1000SHIBUSDT",
+      "score": 72,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.003256,
+      "reference_stop": 0.003211,
+      "reference_target": 0.003346,
+      "reference_rr": 2,
+      "risk_pct": 1.38,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.003212,
+      "volume_ratio": 3.08,
+      "breakout_pct": -1.35,
+      "range_width_pct": 1.85,
+      "change_24h_pct": 7.31,
+      "quote_volume_24h": 2348692.708502,
+      "resistance": 0.003256,
+      "candle_open_ms": 1796593500000
+    }
+  ]
+}
