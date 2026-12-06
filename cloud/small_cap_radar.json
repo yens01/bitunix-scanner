@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-06T21:51:05.738451+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "CLUSDT",
+      "score": 73,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 0.19,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 83.69,
+      "volume_ratio": 1.62,
+      "breakout_pct": 0.01,
+      "range_width_pct": 0.35,
+      "change_24h_pct": 0.58,
+      "quote_volume_24h": 2119259.374,
+      "resistance": 83.68,
+      "candle_open_ms": 1796592600000
+    },
+    {
+      "symbol": "QQQUSDT",
+      "score": 69,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 662.78,
+      "reference_stop": 657.48,
+      "reference_target": 673.38,
+      "reference_rr": 2,
+      "risk_pct": 0.8,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 657.88,
+      "volume_ratio": 1.82,
+      "breakout_pct": -0.74,
+      "range_width_pct": 0.77,
+      "change_24h_pct": 0.69,
+      "quote_volume_24h": 3406880.4869,
+      "resistance": 662.78,
+      "candle_open_ms": 1796592600000
+    }
+  ]
+}
