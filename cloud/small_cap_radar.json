@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-06T15:06:12.726001+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "MINIMAXUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 22.8,
+      "volume_ratio": 9.05,
+      "breakout_pct": 2.1,
+      "range_width_pct": 4.98,
+      "change_24h_pct": 8.51,
+      "quote_volume_24h": 722458.8644,
+      "resistance": 22.33,
+      "candle_open_ms": 1796568300000
+    },
+    {
+      "symbol": "PROMUSDT",
+      "score": 87,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 4.628,
+      "volume_ratio": 5.47,
+      "breakout_pct": 1.62,
+      "range_width_pct": 10.96,
+      "change_24h_pct": 20.13,
+      "quote_volume_24h": 525505.8025,
+      "resistance": 4.554,
+      "candle_open_ms": 1796568300000
+    }
+  ]
+}
