@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-06T00:10:55.113759+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ANTHROPICUSDT",
+      "score": 78,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 128.8,
+      "reference_stop": 128.28,
+      "reference_target": 129.84,
+      "reference_rr": 2,
+      "risk_pct": 0.4,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 128.92,
+      "volume_ratio": 1.7,
+      "breakout_pct": 0.09,
+      "range_width_pct": 0.89,
+      "change_24h_pct": 3.19,
+      "quote_volume_24h": 12753231.5856,
+      "resistance": 128.8,
+      "candle_open_ms": 1796514300000
+    },
+    {
+      "symbol": "XLMUSDT",
+      "score": 76,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.11752,
+      "volume_ratio": 2.73,
+      "breakout_pct": 2.59,
+      "range_width_pct": 10.19,
+      "change_24h_pct": 14.97,
+      "quote_volume_24h": 6195548.93856,
+      "resistance": 0.11455,
+      "candle_open_ms": 1796514300000
+    }
+  ]
+}
