@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-07T07:01:16.838065+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "AKEUSDT",
+      "score": 85,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.000523,
+      "volume_ratio": 2.54,
+      "breakout_pct": 3.16,
+      "range_width_pct": 8.57,
+      "change_24h_pct": 15.71,
+      "quote_volume_24h": 2100222.397024,
+      "resistance": 0.000507,
+      "candle_open_ms": 1796625900000
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "score": 83,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.10296,
+      "volume_ratio": 2.09,
+      "breakout_pct": 0.82,
+      "range_width_pct": 15.57,
+      "change_24h_pct": 21.12,
+      "quote_volume_24h": 603051.65654,
+      "resistance": 0.10212,
+      "candle_open_ms": 1796625900000
+    }
+  ]
+}
