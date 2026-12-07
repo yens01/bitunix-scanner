@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-07T08:50:59.479927+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "AUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.05664,
+      "volume_ratio": 298.66,
+      "breakout_pct": 1.31,
+      "range_width_pct": 9.82,
+      "change_24h_pct": 17.23,
+      "quote_volume_24h": 1446669.32575,
+      "resistance": 0.05591,
+      "candle_open_ms": 1796632200000
+    },
+    {
+      "symbol": "1000BONKUSDT",
+      "score": 86,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.001976,
+      "volume_ratio": 2.71,
+      "breakout_pct": 0.71,
+      "range_width_pct": 6.46,
+      "change_24h_pct": 13.45,
+      "quote_volume_24h": 800833.978909,
+      "resistance": 0.001962,
+      "candle_open_ms": 1796632200000
+    }
+  ]
+}
