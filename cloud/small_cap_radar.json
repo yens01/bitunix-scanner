@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-07T17:36:19.345337+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ONEUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.0009236,
+      "volume_ratio": 13.75,
+      "breakout_pct": 0.31,
+      "range_width_pct": 7.86,
+      "change_24h_pct": 15.01,
+      "quote_volume_24h": 1097458.5587306,
+      "resistance": 0.0009207,
+      "candle_open_ms": 1796663700000
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "score": 74,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 3758.8,
+      "reference_stop": 3722.44,
+      "reference_target": 3831.52,
+      "reference_rr": 2,
+      "risk_pct": 0.97,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 3723.28,
+      "volume_ratio": 2.89,
+      "breakout_pct": -0.94,
+      "range_width_pct": 1.01,
+      "change_24h_pct": -1.1,
+      "quote_volume_24h": 7290333.86669,
+      "resistance": 3758.8,
+      "candle_open_ms": 1796663700000
+    }
+  ]
+}
