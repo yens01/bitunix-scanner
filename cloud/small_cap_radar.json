@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-07T11:16:05.861517+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "PIEVERSEUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 4.4238,
+      "volume_ratio": 19.8,
+      "breakout_pct": 14.47,
+      "range_width_pct": 12.37,
+      "change_24h_pct": 42.59,
+      "quote_volume_24h": 3902031.0546,
+      "resistance": 3.8646,
+      "candle_open_ms": 1796641200000
+    },
+    {
+      "symbol": "GRVTUSDT",
+      "score": 83,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.10976,
+      "volume_ratio": 2.12,
+      "breakout_pct": 1.8,
+      "range_width_pct": 9.2,
+      "change_24h_pct": 12.0,
+      "quote_volume_24h": 865007.26334,
+      "resistance": 0.10782,
+      "candle_open_ms": 1796641200000
+    }
+  ]
+}
