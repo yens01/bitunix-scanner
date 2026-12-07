@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-07T21:01:41.642715+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "XAUTUSDT",
+      "score": 60,
+      "stage": "潛伏",
+      "entry_status": "等待回踩",
+      "entry_reason": "價格回測先前壓力；需再次確認支撐",
+      "reference_entry": 3756.39,
+      "reference_stop": 3739.0,
+      "reference_target": 3791.17,
+      "reference_rr": 2,
+      "risk_pct": 0.46,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 3755.3,
+      "volume_ratio": 1.79,
+      "breakout_pct": -0.03,
+      "range_width_pct": 0.93,
+      "change_24h_pct": -0.25,
+      "quote_volume_24h": 6884272.83554,
+      "resistance": 3756.39,
+      "candle_open_ms": 1796676300000
+    }
+  ]
+}
