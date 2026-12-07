@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-07T08:01:45.245523+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SKYAIUSDT",
+      "score": 89,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.03244,
+      "volume_ratio": 35.33,
+      "breakout_pct": 8.6,
+      "range_width_pct": 6.26,
+      "change_24h_pct": 38.11,
+      "quote_volume_24h": 644864.597,
+      "resistance": 0.02987,
+      "candle_open_ms": 1796629500000
+    },
+    {
+      "symbol": "USELESSUSDT",
+      "score": 89,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.08246,
+      "volume_ratio": 24.28,
+      "breakout_pct": 0.86,
+      "range_width_pct": 5.01,
+      "change_24h_pct": 8.76,
+      "quote_volume_24h": 950139.92285,
+      "resistance": 0.08176,
+      "candle_open_ms": 1796629500000
+    }
+  ]
+}
