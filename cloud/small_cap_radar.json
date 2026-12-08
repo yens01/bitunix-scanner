@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-08T20:06:34.422903+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "NATGASUSDT",
+      "score": 89,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 3.474,
+      "reference_stop": 3.43,
+      "reference_target": 3.562,
+      "reference_rr": 2,
+      "risk_pct": 1.27,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 3.436,
+      "volume_ratio": 4.07,
+      "breakout_pct": -1.09,
+      "range_width_pct": 1.64,
+      "change_24h_pct": 0.35,
+      "quote_volume_24h": 7565744.0501,
+      "resistance": 3.474,
+      "candle_open_ms": 1796759100000
+    },
+    {
+      "symbol": "BZUSDT",
+      "score": 66,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 90.08,
+      "reference_stop": 89.56,
+      "reference_target": 91.12,
+      "reference_rr": 2,
+      "risk_pct": 0.58,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 89.71,
+      "volume_ratio": 1.57,
+      "breakout_pct": -0.41,
+      "range_width_pct": 1.46,
+      "change_24h_pct": 0.61,
+      "quote_volume_24h": 7188866.6375,
+      "resistance": 90.08,
+      "candle_open_ms": 1796759100000
+    }
+  ]
+}
