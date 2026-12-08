@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-08T00:36:21.100572+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SKHYNIXUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 940.7,
+      "volume_ratio": 16.33,
+      "breakout_pct": 1.7,
+      "range_width_pct": 2.56,
+      "change_24h_pct": -0.16,
+      "quote_volume_24h": 40869513.0277,
+      "resistance": 925.02,
+      "candle_open_ms": 1796688900000
+    },
+    {
+      "symbol": "KORUUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 7.31,
+      "volume_ratio": 10.58,
+      "breakout_pct": 2.09,
+      "range_width_pct": 6.87,
+      "change_24h_pct": 1.4,
+      "quote_volume_24h": 25326023.4276,
+      "resistance": 7.16,
+      "candle_open_ms": 1796688900000
+    }
+  ]
+}
