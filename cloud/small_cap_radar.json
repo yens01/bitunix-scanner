@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-08T23:06:08.562244+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ZESTUSDT",
+      "score": 82,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.12446,
+      "volume_ratio": 4.2,
+      "breakout_pct": 0.81,
+      "range_width_pct": 13.91,
+      "change_24h_pct": 25.6,
+      "quote_volume_24h": 718771.44457,
+      "resistance": 0.12346,
+      "candle_open_ms": 1796769900000
+    },
+    {
+      "symbol": "SAGAUSDT",
+      "score": 78,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.01478,
+      "volume_ratio": 3.18,
+      "breakout_pct": 6.87,
+      "range_width_pct": 15.25,
+      "change_24h_pct": 28.16,
+      "quote_volume_24h": 579954.862483,
+      "resistance": 0.01383,
+      "candle_open_ms": 1796769900000
+    }
+  ]
+}
