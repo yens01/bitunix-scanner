@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-08T04:40:59.843822+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "INITUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.12731,
+      "volume_ratio": 7.83,
+      "breakout_pct": 4.58,
+      "range_width_pct": 7.33,
+      "change_24h_pct": 11.66,
+      "quote_volume_24h": 575698.02015,
+      "resistance": 0.12174,
+      "candle_open_ms": 1796703300000
+    },
+    {
+      "symbol": "AKEUSDT",
+      "score": 92,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.000577,
+      "volume_ratio": 4.16,
+      "breakout_pct": 1.41,
+      "range_width_pct": 5.76,
+      "change_24h_pct": 15.34,
+      "quote_volume_24h": 2157898.504461,
+      "resistance": 0.000569,
+      "candle_open_ms": 1796703300000
+    }
+  ]
+}
