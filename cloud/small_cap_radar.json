@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-09T23:25:58.206067+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "KATUSDT",
+      "score": 86,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.002772,
+      "volume_ratio": 5.3,
+      "breakout_pct": 1.58,
+      "range_width_pct": 10.93,
+      "change_24h_pct": 21.24,
+      "quote_volume_24h": 3372181.61522,
+      "resistance": 0.002729,
+      "candle_open_ms": 1796857200000
+    },
+    {
+      "symbol": "TQQQUSDT",
+      "score": 81,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 50.2,
+      "reference_stop": 49.32,
+      "reference_target": 51.96,
+      "reference_rr": 2,
+      "risk_pct": 1.75,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 49.69,
+      "volume_ratio": 3.79,
+      "breakout_pct": -1.02,
+      "range_width_pct": 8.17,
+      "change_24h_pct": 4.08,
+      "quote_volume_24h": 14075199.5134,
+      "resistance": 50.2,
+      "candle_open_ms": 1796857200000
+    }
+  ]
+}
