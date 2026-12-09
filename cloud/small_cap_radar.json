@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-09T07:11:11.171740+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ICNTUSDT",
+      "score": 92,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.2874,
+      "volume_ratio": 4.25,
+      "breakout_pct": 1.91,
+      "range_width_pct": 9.13,
+      "change_24h_pct": 10.49,
+      "quote_volume_24h": 935004.1628,
+      "resistance": 0.282,
+      "candle_open_ms": 1796798700000
+    }
+  ]
+}
