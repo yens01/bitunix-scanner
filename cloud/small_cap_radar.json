@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-09T16:46:24.938931+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SNDKUSDT",
+      "score": 76,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 92.61,
+      "volume_ratio": 2.75,
+      "breakout_pct": 0.55,
+      "range_width_pct": 8.2,
+      "change_24h_pct": 5.51,
+      "quote_volume_24h": 64253855.8904,
+      "resistance": 92.1,
+      "candle_open_ms": 1796833800000
+    }
+  ]
+}
