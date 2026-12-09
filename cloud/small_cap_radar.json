@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-09T04:31:09.723031+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "XAUTUSDT",
+      "score": 68,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 3763.94,
+      "reference_stop": 3741.24,
+      "reference_target": 3809.34,
+      "reference_rr": 2,
+      "risk_pct": 0.6,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 3762.14,
+      "volume_ratio": 1.77,
+      "breakout_pct": -0.05,
+      "range_width_pct": 1.26,
+      "change_24h_pct": 0.28,
+      "quote_volume_24h": 5369629.79142,
+      "resistance": 3763.94,
+      "candle_open_ms": 1796789700000
+    },
+    {
+      "symbol": "SPCXUSDT",
+      "score": 65,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 134.58,
+      "reference_stop": 132.52,
+      "reference_target": 138.7,
+      "reference_rr": 2,
+      "risk_pct": 1.53,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 132.59,
+      "volume_ratio": 1.51,
+      "breakout_pct": -1.48,
+      "range_width_pct": 1.26,
+      "change_24h_pct": 2.06,
+      "quote_volume_24h": 12079719.2887,
+      "resistance": 134.58,
+      "candle_open_ms": 1796789700000
+    }
+  ]
+}
