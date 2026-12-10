@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-10T07:55:53.663088+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "FETUSDT",
+      "score": 96,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.0912,
+      "volume_ratio": 5.31,
+      "breakout_pct": 2.24,
+      "range_width_pct": 4.69,
+      "change_24h_pct": 15.62,
+      "quote_volume_24h": 3127194.6883,
+      "resistance": 0.0892,
+      "candle_open_ms": 1796887800000
+    },
+    {
+      "symbol": "SPCXUSDT",
+      "score": 77,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 138.83,
+      "reference_stop": 137.34,
+      "reference_target": 141.81,
+      "reference_rr": 2,
+      "risk_pct": 1.07,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 138.91,
+      "volume_ratio": 1.6,
+      "breakout_pct": 0.06,
+      "range_width_pct": 1.61,
+      "change_24h_pct": 4.2,
+      "quote_volume_24h": 38613065.5364,
+      "resistance": 138.83,
+      "candle_open_ms": 1796887800000
+    }
+  ]
+}
