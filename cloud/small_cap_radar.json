@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-10T19:16:16.736602+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "KITEUSDT",
+      "score": 87,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.12014,
+      "volume_ratio": 2.98,
+      "breakout_pct": 0.52,
+      "range_width_pct": 7.81,
+      "change_24h_pct": 14.1,
+      "quote_volume_24h": 649497.27781,
+      "resistance": 0.11952,
+      "candle_open_ms": 1796929200000
+    },
+    {
+      "symbol": "JELLYJELLYUSDT",
+      "score": 83,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.0502,
+      "volume_ratio": 4.57,
+      "breakout_pct": 0.52,
+      "range_width_pct": 15.44,
+      "change_24h_pct": 20.3,
+      "quote_volume_24h": 724785.76277,
+      "resistance": 0.04994,
+      "candle_open_ms": 1796929200000
+    }
+  ]
+}
