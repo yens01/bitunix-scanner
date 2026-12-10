@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-10T20:55:58.162246+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ZECUSDT",
+      "score": 65,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 777.6,
+      "reference_stop": 762.64,
+      "reference_target": 807.52,
+      "reference_rr": 2,
+      "risk_pct": 1.92,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 767.28,
+      "volume_ratio": 1.5,
+      "breakout_pct": -1.33,
+      "range_width_pct": 3.44,
+      "change_24h_pct": 1.81,
+      "quote_volume_24h": 87540122.85946,
+      "resistance": 777.6,
+      "candle_open_ms": 1796934600000
+    }
+  ]
+}
