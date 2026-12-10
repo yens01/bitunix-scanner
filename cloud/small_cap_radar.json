@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-10T19:05:51.901139+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "JELLYJELLYUSDT",
+      "score": 93,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.05082,
+      "volume_ratio": 4.43,
+      "breakout_pct": 1.76,
+      "range_width_pct": 15.44,
+      "change_24h_pct": 19.72,
+      "quote_volume_24h": 717388.83451,
+      "resistance": 0.04994,
+      "candle_open_ms": 1796928300000
+    },
+    {
+      "symbol": "XPLUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.0256,
+      "volume_ratio": 7.38,
+      "breakout_pct": 3.23,
+      "range_width_pct": 6.85,
+      "change_24h_pct": 9.3,
+      "quote_volume_24h": 2629511.19293,
+      "resistance": 0.0248,
+      "candle_open_ms": 1796928300000
+    }
+  ]
+}
