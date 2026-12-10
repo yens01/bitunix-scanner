@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-10T20:31:22.128785+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "BZUSDT",
+      "score": 72,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 89.03,
+      "reference_stop": 88.32,
+      "reference_target": 90.45,
+      "reference_rr": 2,
+      "risk_pct": 0.8,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 88.38,
+      "volume_ratio": 2.09,
+      "breakout_pct": -0.73,
+      "range_width_pct": 1.03,
+      "change_24h_pct": 0.06,
+      "quote_volume_24h": 4804781.05834,
+      "resistance": 89.03,
+      "candle_open_ms": 1796933700000
+    }
+  ]
+}
