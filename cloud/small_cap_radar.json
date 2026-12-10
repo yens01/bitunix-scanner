@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-10T09:55:55.015357+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "TQQQUSDT",
+      "score": 65,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 48.2,
+      "reference_stop": 46.99,
+      "reference_target": 50.62,
+      "reference_rr": 2,
+      "risk_pct": 2.51,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 47.63,
+      "volume_ratio": 1.51,
+      "breakout_pct": -1.18,
+      "range_width_pct": 2.58,
+      "change_24h_pct": 1.39,
+      "quote_volume_24h": 15707391.0724,
+      "resistance": 48.2,
+      "candle_open_ms": 1796895000000
+    }
+  ]
+}
