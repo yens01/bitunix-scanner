@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-10T23:36:30.566973+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "BTWUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 2.6786,
+      "volume_ratio": 18.31,
+      "breakout_pct": 4.14,
+      "range_width_pct": 8.93,
+      "change_24h_pct": 34.07,
+      "quote_volume_24h": 5342178.897,
+      "resistance": 2.572,
+      "candle_open_ms": 1796944500000
+    },
+    {
+      "symbol": "1000PEPEUSDT",
+      "score": 79,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.0036578,
+      "reference_stop": 0.0036026,
+      "reference_target": 0.0037682,
+      "reference_rr": 2,
+      "risk_pct": 1.51,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.003652,
+      "volume_ratio": 2.68,
+      "breakout_pct": -0.16,
+      "range_width_pct": 1.72,
+      "change_24h_pct": 0.26,
+      "quote_volume_24h": 8673289.5521475,
+      "resistance": 0.0036578,
+      "candle_open_ms": 1796944500000
+    }
+  ]
+}
