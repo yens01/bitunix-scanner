@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-10T10:21:23.888190+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "API3USDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.174,
+      "volume_ratio": 261.93,
+      "breakout_pct": 13.8,
+      "range_width_pct": 3.73,
+      "change_24h_pct": 16.98,
+      "quote_volume_24h": 718342.83045,
+      "resistance": 0.1529,
+      "candle_open_ms": 1796896800000
+    },
+    {
+      "symbol": "CLUSDT",
+      "score": 87,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 81.8,
+      "reference_stop": 81.08,
+      "reference_target": 83.24,
+      "reference_rr": 2,
+      "risk_pct": 0.88,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 81.87,
+      "volume_ratio": 2.42,
+      "breakout_pct": 0.09,
+      "range_width_pct": 0.9,
+      "change_24h_pct": 0.27,
+      "quote_volume_24h": 8983470.64,
+      "resistance": 81.8,
+      "candle_open_ms": 1796896800000
+    }
+  ]
+}
