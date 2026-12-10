@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-10T06:21:31.009222+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ANTHROPICUSDT",
+      "score": 89,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 120.64,
+      "reference_stop": 117.86,
+      "reference_target": 126.2,
+      "reference_rr": 2,
+      "risk_pct": 2.3,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 119.28,
+      "volume_ratio": 7.28,
+      "breakout_pct": -1.13,
+      "range_width_pct": 3.66,
+      "change_24h_pct": 4.11,
+      "quote_volume_24h": 29147748.3804,
+      "resistance": 120.64,
+      "candle_open_ms": 1796882400000
+    },
+    {
+      "symbol": "NATGASUSDT",
+      "score": 64,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 3.389,
+      "reference_stop": 3.356,
+      "reference_target": 3.455,
+      "reference_rr": 2,
+      "risk_pct": 0.97,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 3.36,
+      "volume_ratio": 2.1,
+      "breakout_pct": -0.86,
+      "range_width_pct": 0.92,
+      "change_24h_pct": -1.24,
+      "quote_volume_24h": 10418137.9011,
+      "resistance": 3.389,
+      "candle_open_ms": 1796882400000
+    }
+  ]
+}
