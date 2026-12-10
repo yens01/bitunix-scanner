@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-10T01:16:01.839040+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "BZUSDT",
+      "score": 81,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 89.09,
+      "reference_stop": 88.35,
+      "reference_target": 90.57,
+      "reference_rr": 2,
+      "risk_pct": 0.83,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 88.37,
+      "volume_ratio": 4.46,
+      "breakout_pct": -0.81,
+      "range_width_pct": 1.1,
+      "change_24h_pct": -1.43,
+      "quote_volume_24h": 5602250.1351,
+      "resistance": 89.09,
+      "candle_open_ms": 1796864400000
+    },
+    {
+      "symbol": "CLUSDT",
+      "score": 71,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 81.98,
+      "reference_stop": 81.26,
+      "reference_target": 83.42,
+      "reference_rr": 2,
+      "risk_pct": 0.88,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 81.28,
+      "volume_ratio": 2.65,
+      "breakout_pct": -0.85,
+      "range_width_pct": 1.13,
+      "change_24h_pct": -0.64,
+      "quote_volume_24h": 9670423.71,
+      "resistance": 81.98,
+      "candle_open_ms": 1796864400000
+    }
+  ]
+}
