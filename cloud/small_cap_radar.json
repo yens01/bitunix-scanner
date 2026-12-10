@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-10T17:56:23.032010+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "CKBUSDT",
+      "score": 81,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.0015086,
+      "volume_ratio": 3.92,
+      "breakout_pct": 3.0,
+      "range_width_pct": 12.21,
+      "change_24h_pct": 18.61,
+      "quote_volume_24h": 1976201.7146281,
+      "resistance": 0.0014646,
+      "candle_open_ms": 1796923800000
+    },
+    {
+      "symbol": "STRKUSDT",
+      "score": 61,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 5.07,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 0.04614,
+      "volume_ratio": 1.59,
+      "breakout_pct": 1.3,
+      "range_width_pct": 10.72,
+      "change_24h_pct": 6.58,
+      "quote_volume_24h": 11392922.148994,
+      "resistance": 0.04555,
+      "candle_open_ms": 1796923800000
+    }
+  ]
+}
