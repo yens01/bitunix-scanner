@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-10T21:11:40.502665+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SPCXUSDT",
+      "score": 66,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 140.13,
+      "reference_stop": 137.67,
+      "reference_target": 145.05,
+      "reference_rr": 2,
+      "risk_pct": 1.76,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 139.29,
+      "volume_ratio": 1.59,
+      "breakout_pct": -0.6,
+      "range_width_pct": 1.88,
+      "change_24h_pct": 0.62,
+      "quote_volume_24h": 15700792.2543,
+      "resistance": 140.13,
+      "candle_open_ms": 1796935500000
+    }
+  ]
+}
