@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-10T17:11:35.294933+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "CKBUSDT",
+      "score": 94,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.0014776,
+      "volume_ratio": 4.78,
+      "breakout_pct": 3.71,
+      "range_width_pct": 9.16,
+      "change_24h_pct": 18.09,
+      "quote_volume_24h": 1813010.5510644,
+      "resistance": 0.0014248,
+      "candle_open_ms": 1796921100000
+    },
+    {
+      "symbol": "UVXYUSDT",
+      "score": 74,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 21.97,
+      "volume_ratio": 2.27,
+      "breakout_pct": 3.68,
+      "range_width_pct": 13.32,
+      "change_24h_pct": 12.11,
+      "quote_volume_24h": 1574688.9957,
+      "resistance": 21.19,
+      "candle_open_ms": 1796921100000
+    }
+  ]
+}
