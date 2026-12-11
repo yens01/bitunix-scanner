@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-11T00:41:09.186308+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "PAXGUSDT",
+      "score": 74,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 3695.56,
+      "reference_stop": 3640.24,
+      "reference_target": 3806.2,
+      "reference_rr": 2,
+      "risk_pct": 1.5,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 3643.72,
+      "volume_ratio": 5.87,
+      "breakout_pct": -1.4,
+      "range_width_pct": 1.31,
+      "change_24h_pct": -3.91,
+      "quote_volume_24h": 7339868.4148,
+      "resistance": 3695.56,
+      "candle_open_ms": 1796948100000
+    }
+  ]
+}
