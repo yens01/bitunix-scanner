@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-11T23:46:05.812864+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "TAOUSDT",
+      "score": 74,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 147.26,
+      "reference_stop": 144.92,
+      "reference_target": 151.94,
+      "reference_rr": 2,
+      "risk_pct": 1.59,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 146.44,
+      "volume_ratio": 2.24,
+      "breakout_pct": -0.56,
+      "range_width_pct": 2.09,
+      "change_24h_pct": 1.24,
+      "quote_volume_24h": 6995347.67034,
+      "resistance": 147.26,
+      "candle_open_ms": 1797031800000
+    }
+  ]
+}
