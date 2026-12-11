@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-11T20:51:30.691714+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "BTWUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 4.388,
+      "volume_ratio": 6.32,
+      "breakout_pct": 1.88,
+      "range_width_pct": 13.03,
+      "change_24h_pct": 81.33,
+      "quote_volume_24h": 15979169.4998,
+      "resistance": 4.3069,
+      "candle_open_ms": 1797021000000
+    },
+    {
+      "symbol": "ENAUSDT",
+      "score": 63,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.09638,
+      "reference_stop": 0.09466,
+      "reference_target": 0.09982,
+      "reference_rr": 2,
+      "risk_pct": 1.78,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.09556,
+      "volume_ratio": 2.02,
+      "breakout_pct": -0.85,
+      "range_width_pct": 2.09,
+      "change_24h_pct": -0.82,
+      "quote_volume_24h": 8961728.64862,
+      "resistance": 0.09638,
+      "candle_open_ms": 1797021000000
+    }
+  ]
+}
