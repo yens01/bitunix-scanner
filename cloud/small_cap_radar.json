@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-11T07:26:17.249788+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "FIGHTUSDT",
+      "score": 89,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.036351,
+      "volume_ratio": 15.5,
+      "breakout_pct": 10.53,
+      "range_width_pct": 7.28,
+      "change_24h_pct": 28.95,
+      "quote_volume_24h": 5914944.058858,
+      "resistance": 0.032889,
+      "candle_open_ms": 1796972400000
+    },
+    {
+      "symbol": "PAXGUSDT",
+      "score": 70,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 3652.76,
+      "reference_stop": 3630.28,
+      "reference_target": 3697.72,
+      "reference_rr": 2,
+      "risk_pct": 0.62,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 3654.6,
+      "volume_ratio": 1.65,
+      "breakout_pct": 0.05,
+      "range_width_pct": 0.77,
+      "change_24h_pct": -2.4,
+      "quote_volume_24h": 7634936.61259,
+      "resistance": 3652.76,
+      "candle_open_ms": 1796972400000
+    }
+  ]
+}
