@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-11T23:11:27.210625+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "XPLUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.02542,
+      "volume_ratio": 10.21,
+      "breakout_pct": 6.76,
+      "range_width_pct": 5.82,
+      "change_24h_pct": 8.8,
+      "quote_volume_24h": 2598049.06521,
+      "resistance": 0.02381,
+      "candle_open_ms": 1797029100000
+    },
+    {
+      "symbol": "ENAUSDT",
+      "score": 66,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.09666,
+      "reference_stop": 0.09576,
+      "reference_target": 0.09846,
+      "reference_rr": 2,
+      "risk_pct": 0.93,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.0963,
+      "volume_ratio": 1.56,
+      "breakout_pct": -0.37,
+      "range_width_pct": 2.13,
+      "change_24h_pct": 3.53,
+      "quote_volume_24h": 7370791.60163,
+      "resistance": 0.09666,
+      "candle_open_ms": 1797029100000
+    }
+  ]
+}
