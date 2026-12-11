@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-11T05:36:32.553605+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ACTUSDT",
+      "score": 92,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.013486,
+      "volume_ratio": 4.24,
+      "breakout_pct": 6.31,
+      "range_width_pct": 9.95,
+      "change_24h_pct": 16.63,
+      "quote_volume_24h": 561865.954022,
+      "resistance": 0.012686,
+      "candle_open_ms": 1796966100000
+    }
+  ]
+}
