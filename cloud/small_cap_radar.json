@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-11T14:26:33.421640+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "AKEUSDT",
+      "score": 85,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.0006312,
+      "volume_ratio": 2.46,
+      "breakout_pct": 5.66,
+      "range_width_pct": 14.84,
+      "change_24h_pct": 21.7,
+      "quote_volume_24h": 2352304.4006687,
+      "resistance": 0.0005974,
+      "candle_open_ms": 1796997600000
+    },
+    {
+      "symbol": "GRASSUSDT",
+      "score": 73,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.3274,
+      "volume_ratio": 2.02,
+      "breakout_pct": 1.43,
+      "range_width_pct": 9.05,
+      "change_24h_pct": 12.23,
+      "quote_volume_24h": 842128.99369,
+      "resistance": 0.3228,
+      "candle_open_ms": 1796997600000
+    }
+  ]
+}
