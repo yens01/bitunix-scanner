@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-11T13:46:05.422166+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "GRASSUSDT",
+      "score": 83,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.325,
+      "volume_ratio": 2.07,
+      "breakout_pct": 2.43,
+      "range_width_pct": 7.2,
+      "change_24h_pct": 13.17,
+      "quote_volume_24h": 824274.53452,
+      "resistance": 0.3173,
+      "candle_open_ms": 1796995800000
+    },
+    {
+      "symbol": "CLUSDT",
+      "score": 60,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 78.0,
+      "reference_stop": 76.9,
+      "reference_target": 80.2,
+      "reference_rr": 2,
+      "risk_pct": 1.41,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 77.21,
+      "volume_ratio": 2.32,
+      "breakout_pct": -1.01,
+      "range_width_pct": 1.97,
+      "change_24h_pct": -5.93,
+      "quote_volume_24h": 16249694.381,
+      "resistance": 78.0,
+      "candle_open_ms": 1796995800000
+    }
+  ]
+}
