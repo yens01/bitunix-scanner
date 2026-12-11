@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-11T13:11:30.899016+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "PAXGUSDT",
+      "score": 81,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 3715.41,
+      "reference_stop": 3690.02,
+      "reference_target": 3766.19,
+      "reference_rr": 2,
+      "risk_pct": 0.68,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 3690.62,
+      "volume_ratio": 4.61,
+      "breakout_pct": -0.67,
+      "range_width_pct": 1.38,
+      "change_24h_pct": -1.82,
+      "quote_volume_24h": 8059718.61359,
+      "resistance": 3715.41,
+      "candle_open_ms": 1796993100000
+    },
+    {
+      "symbol": "TSLAUSDT",
+      "score": 67,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 349.6,
+      "reference_stop": 346.91,
+      "reference_target": 354.98,
+      "reference_rr": 2,
+      "risk_pct": 0.77,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 347.4,
+      "volume_ratio": 2.35,
+      "breakout_pct": -0.63,
+      "range_width_pct": 2.67,
+      "change_24h_pct": -1.34,
+      "quote_volume_24h": 9090168.9155,
+      "resistance": 349.6,
+      "candle_open_ms": 1796993100000
+    }
+  ]
+}
