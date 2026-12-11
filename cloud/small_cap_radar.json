@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-11T03:06:15.441827+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "NATGASUSDT",
+      "score": 79,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 3.556,
+      "reference_stop": 3.515,
+      "reference_target": 3.638,
+      "reference_rr": 2,
+      "risk_pct": 1.15,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 3.527,
+      "volume_ratio": 2.67,
+      "breakout_pct": -0.82,
+      "range_width_pct": 1.25,
+      "change_24h_pct": 4.5,
+      "quote_volume_24h": 5165329.1609,
+      "resistance": 3.556,
+      "candle_open_ms": 1796957100000
+    }
+  ]
+}
