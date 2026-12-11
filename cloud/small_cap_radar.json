@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-11T02:56:01.832249+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "BTWUSDT",
+      "score": 87,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 3.0024,
+      "volume_ratio": 2.95,
+      "breakout_pct": 4.98,
+      "range_width_pct": 15.89,
+      "change_24h_pct": 47.44,
+      "quote_volume_24h": 6645335.4561,
+      "resistance": 2.8599,
+      "candle_open_ms": 1796956200000
+    }
+  ]
+}
