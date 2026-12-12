@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-12T06:21:08.014241+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "OKBUSDT",
+      "score": 91,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 87.84,
+      "volume_ratio": 3.92,
+      "breakout_pct": 1.31,
+      "range_width_pct": 4.09,
+      "change_24h_pct": 10.66,
+      "quote_volume_24h": 637954.8423,
+      "resistance": 86.7,
+      "candle_open_ms": 1797055200000
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "score": 77,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 60.087,
+      "reference_stop": 59.721,
+      "reference_target": 60.819,
+      "reference_rr": 2,
+      "risk_pct": 0.61,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 60.09,
+      "volume_ratio": 1.61,
+      "breakout_pct": 0.0,
+      "range_width_pct": 1.54,
+      "change_24h_pct": 2.12,
+      "quote_volume_24h": 23464627.25073,
+      "resistance": 60.087,
+      "candle_open_ms": 1797055200000
+    }
+  ]
+}
