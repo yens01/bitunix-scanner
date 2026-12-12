@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-12T20:16:21.374180+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "MONUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.00773,
+      "volume_ratio": 22.47,
+      "breakout_pct": 13.01,
+      "range_width_pct": 10.5,
+      "change_24h_pct": 20.5,
+      "quote_volume_24h": 910594.07608,
+      "resistance": 0.00684,
+      "candle_open_ms": 1797105600000
+    },
+    {
+      "symbol": "MUUSDT",
+      "score": 65,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 0.27,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 769.84,
+      "volume_ratio": 1.83,
+      "breakout_pct": -0.04,
+      "range_width_pct": 0.4,
+      "change_24h_pct": 2.2,
+      "quote_volume_24h": 1750888.5886,
+      "resistance": 770.12,
+      "candle_open_ms": 1797105600000
+    }
+  ]
+}
