@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-12T18:25:49.859196+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "TSLAUSDT",
+      "score": 65,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 353.33,
+      "reference_stop": 351.36,
+      "reference_target": 357.27,
+      "reference_rr": 2,
+      "risk_pct": 0.56,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 351.72,
+      "volume_ratio": 1.82,
+      "breakout_pct": -0.46,
+      "range_width_pct": 0.43,
+      "change_24h_pct": 1.18,
+      "quote_volume_24h": 2138334.7857,
+      "resistance": 353.33,
+      "candle_open_ms": 1797098400000
+    },
+    {
+      "symbol": "AKEUSDT",
+      "score": 63,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 0.0005702,
+      "reference_stop": 0.0005538,
+      "reference_target": 0.000603,
+      "reference_rr": 2,
+      "risk_pct": 2.88,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.0005904,
+      "volume_ratio": 5.09,
+      "breakout_pct": 3.54,
+      "range_width_pct": 5.28,
+      "change_24h_pct": -2.74,
+      "quote_volume_24h": 2396907.2337973,
+      "resistance": 0.0005702,
+      "candle_open_ms": 1797098400000
+    }
+  ]
+}
