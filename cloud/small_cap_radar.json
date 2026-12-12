@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-12T21:30:58.337483+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "QNTUSDT",
+      "score": 89,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 128.66,
+      "volume_ratio": 7.16,
+      "breakout_pct": 3.21,
+      "range_width_pct": 11.83,
+      "change_24h_pct": 13.72,
+      "quote_volume_24h": 1391594.124,
+      "resistance": 124.66,
+      "candle_open_ms": 1797110100000
+    }
+  ]
+}
