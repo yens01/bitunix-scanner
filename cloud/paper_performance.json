@@ -1,0 +1,1536 @@
+{
+  "schema_version": 1,
+  "source": "paper_state.events (simulated orders, not exchange fills)",
+  "assumptions": {
+    "starting_capital_usdt": 50.0,
+    "pnl": "estimated net after modelled costs; no live execution",
+    "unrealized_pnl": "estimated using last closed candle, not executable quote",
+    "drawdown": "closed-trade equity only; excludes intratrade excursions"
+  },
+  "day_utc": "2026-12-12",
+  "orders_today": 2,
+  "open_position": {
+    "signal_id": "b7cbbd6c7681",
+    "symbol": "BLUAIUSDT",
+    "side": "short",
+    "entry": 0.006064,
+    "stop": 0.006163903571428572,
+    "tp": 0.0058535228571428575,
+    "quantity": 2207.6152381461643,
+    "opened_at": "2026-12-12T00:20:30.444069+00:00",
+    "entry_bar_ms": 1797027300000
+  },
+  "mark": {
+    "symbol": "BLUAIUSDT",
+    "price": 0.005995,
+    "open_time_ms": 1797040800000
+  },
+  "estimated_unrealized_pnl_usdt": 0.12304166,
+  "estimated_marked_equity_usdt": 46.74561135,
+  "unmatched_close_events": 0,
+  "duplicate_open_events": 0,
+  "duplicate_close_events": 0,
+  "unmatched_open_events": 1,
+  "overall": {
+    "closed_trades": 59,
+    "wins": 18,
+    "losses": 41,
+    "breakeven": 0,
+    "win_rate_pct": 30.51,
+    "estimated_net_pnl_usdt": -3.37743031,
+    "average_net_pnl_usdt": -0.05724458,
+    "average_win_usdt": 0.38203087,
+    "average_loss_usdt": -0.25009722,
+    "profit_factor": 0.6706,
+    "max_drawdown_usdt": 4.05275234,
+    "max_drawdown_pct": 8.0458,
+    "ending_equity_usdt": 46.62256969,
+    "equity_curve": [
+      {
+        "signal_id": "93c9aad04348",
+        "equity_usdt": 50.37073822
+      },
+      {
+        "signal_id": "5521c5e60341",
+        "equity_usdt": 50.12053747
+      },
+      {
+        "signal_id": "dbf661ed5c6e",
+        "equity_usdt": 49.87028883
+      },
+      {
+        "signal_id": "9515853ce6de",
+        "equity_usdt": 49.62008557
+      },
+      {
+        "signal_id": "412f4501fc89",
+        "equity_usdt": 49.3698207
+      },
+      {
+        "signal_id": "405c6d2dd4d2",
+        "equity_usdt": 49.11960879
+      },
+      {
+        "signal_id": "37cf86179de4",
+        "equity_usdt": 48.86941556
+      },
+      {
+        "signal_id": "60bd34497617",
+        "equity_usdt": 48.61919161
+      },
+      {
+        "signal_id": "05753547654b",
+        "equity_usdt": 48.36899829
+      },
+      {
+        "signal_id": "025e1f94037b",
+        "equity_usdt": 48.11881281
+      },
+      {
+        "signal_id": "059f8812dd6c",
+        "equity_usdt": 47.86857878
+      },
+      {
+        "signal_id": "0a718b71d453",
+        "equity_usdt": 48.1693598
+      },
+      {
+        "signal_id": "c32ec4343c07",
+        "equity_usdt": 47.91915921
+      },
+      {
+        "signal_id": "9686c0a0ca23",
+        "equity_usdt": 47.66891654
+      },
+      {
+        "signal_id": "c697a5baf7de",
+        "equity_usdt": 48.2934899
+      },
+      {
+        "signal_id": "8aee4756a94f",
+        "equity_usdt": 48.0432799
+      },
+      {
+        "signal_id": "dedefb870fee",
+        "equity_usdt": 47.79307887
+      },
+      {
+        "signal_id": "b6f5d8071c80",
+        "equity_usdt": 47.54286036
+      },
+      {
+        "signal_id": "5a9b330a014e",
+        "equity_usdt": 47.29262276
+      },
+      {
+        "signal_id": "70c6442d2daf",
+        "equity_usdt": 47.56231852
+      },
+      {
+        "signal_id": "ee8bad114caf",
+        "equity_usdt": 47.31256568
+      },
+      {
+        "signal_id": "1af8b55274c7",
+        "equity_usdt": 47.06283245
+      },
+      {
+        "signal_id": "8bf61f2d7d47",
+        "equity_usdt": 47.55215165
+      },
+      {
+        "signal_id": "30e831431553",
+        "equity_usdt": 48.03590516
+      },
+      {
+        "signal_id": "cf85fc8126a9",
+        "equity_usdt": 48.32503928
+      },
+      {
+        "signal_id": "d387879bea98",
+        "equity_usdt": 48.0752766
+      },
+      {
+        "signal_id": "c7825aca0502",
+        "equity_usdt": 47.82508732
+      },
+      {
+        "signal_id": "154a58f4945e",
+        "equity_usdt": 47.57530873
+      },
+      {
+        "signal_id": "9f286adc56ab",
+        "equity_usdt": 47.93971323
+      },
+      {
+        "signal_id": "59191effb9ae",
+        "equity_usdt": 47.68993912
+      },
+      {
+        "signal_id": "afb0e494a3a4",
+        "equity_usdt": 48.20380319
+      },
+      {
+        "signal_id": "55aa641f9de1",
+        "equity_usdt": 48.73125792
+      },
+      {
+        "signal_id": "132cbd686dcd",
+        "equity_usdt": 48.48106113
+      },
+      {
+        "signal_id": "5a4e678c6292",
+        "equity_usdt": 48.23086766
+      },
+      {
+        "signal_id": "cac830fae80d",
+        "equity_usdt": 47.98107323
+      },
+      {
+        "signal_id": "e31435da89d5",
+        "equity_usdt": 47.73128432
+      },
+      {
+        "signal_id": "2c4f9289578d",
+        "equity_usdt": 47.48103609
+      },
+      {
+        "signal_id": "431ea48ea04c",
+        "equity_usdt": 47.23122615
+      },
+      {
+        "signal_id": "07f0edde50db",
+        "equity_usdt": 46.9814268
+      },
+      {
+        "signal_id": "b8fb9d6af16d",
+        "equity_usdt": 46.73162277
+      },
+      {
+        "signal_id": "7558e67a2b88",
+        "equity_usdt": 47.04507886
+      },
+      {
+        "signal_id": "e1a4fa606012",
+        "equity_usdt": 46.79484292
+      },
+      {
+        "signal_id": "c2f81d70bb7d",
+        "equity_usdt": 47.1204654
+      },
+      {
+        "signal_id": "cd249de74105",
+        "equity_usdt": 47.2911491
+      },
+      {
+        "signal_id": "7e9177852d0c",
+        "equity_usdt": 47.56904466
+      },
+      {
+        "signal_id": "c6767df39d3b",
+        "equity_usdt": 47.31882023
+      },
+      {
+        "signal_id": "a45bad40e060",
+        "equity_usdt": 47.06861973
+      },
+      {
+        "signal_id": "cb9be0256683",
+        "equity_usdt": 46.81841646
+      },
+      {
+        "signal_id": "d0f06ab93d25",
+        "equity_usdt": 46.56823116
+      },
+      {
+        "signal_id": "2fae90ba3f1f",
+        "equity_usdt": 46.31798588
+      },
+      {
+        "signal_id": "8ef48a7c6381",
+        "equity_usdt": 46.61622565
+      },
+      {
+        "signal_id": "78b852937412",
+        "equity_usdt": 46.3660346
+      },
+      {
+        "signal_id": "738f0410762f",
+        "equity_usdt": 46.71794671
+      },
+      {
+        "signal_id": "7febc26bcc26",
+        "equity_usdt": 47.13987922
+      },
+      {
+        "signal_id": "454269a5463d",
+        "equity_usdt": 46.89008079
+      },
+      {
+        "signal_id": "c1db497bc781",
+        "equity_usdt": 46.63989413
+      },
+      {
+        "signal_id": "cae314c61dc8",
+        "equity_usdt": 46.3897034
+      },
+      {
+        "signal_id": "682d8729c18c",
+        "equity_usdt": 46.87279836
+      },
+      {
+        "signal_id": "4403901c729f",
+        "equity_usdt": 46.62256969
+      }
+    ]
+  },
+  "groups": [
+    {
+      "dimension": "side",
+      "group": "long",
+      "closed_trades": 15,
+      "wins": 4,
+      "losses": 11,
+      "breakeven": 0,
+      "win_rate_pct": 26.67,
+      "estimated_net_pnl_usdt": -1.11187956,
+      "average_net_pnl_usdt": -0.0741253,
+      "average_win_usdt": 0.40892924,
+      "average_loss_usdt": -0.2497815,
+      "profit_factor": 0.5953
+    },
+    {
+      "dimension": "side",
+      "group": "short",
+      "closed_trades": 44,
+      "wins": 14,
+      "losses": 30,
+      "breakeven": 0,
+      "win_rate_pct": 31.82,
+      "estimated_net_pnl_usdt": -2.26555075,
+      "average_net_pnl_usdt": -0.05148979,
+      "average_win_usdt": 0.37434562,
+      "average_loss_usdt": -0.25021298,
+      "profit_factor": 0.6982
+    },
+    {
+      "dimension": "symbol",
+      "group": "1000PEPEUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25022867,
+      "average_net_pnl_usdt": -0.25022867,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25022867,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "ARIAUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.24979443,
+      "average_net_pnl_usdt": -0.24979443,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.24979443,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "ASTERUSDT",
+      "closed_trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "win_rate_pct": 100.0,
+      "estimated_net_pnl_usdt": 0.62457336,
+      "average_net_pnl_usdt": 0.62457336,
+      "average_win_usdt": 0.62457336,
+      "average_loss_usdt": null,
+      "profit_factor": null
+    },
+    {
+      "dimension": "symbol",
+      "group": "ATOMUSDT",
+      "closed_trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "win_rate_pct": 100.0,
+      "estimated_net_pnl_usdt": 0.1706837,
+      "average_net_pnl_usdt": 0.1706837,
+      "average_win_usdt": 0.1706837,
+      "average_loss_usdt": null,
+      "profit_factor": null
+    },
+    {
+      "dimension": "symbol",
+      "group": "BEAMXUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25018548,
+      "average_net_pnl_usdt": -0.25018548,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25018548,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "BLESSUSDT",
+      "closed_trades": 2,
+      "wins": 0,
+      "losses": 2,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.50043875,
+      "average_net_pnl_usdt": -0.25021938,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25021938,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "BLURUSDT",
+      "closed_trades": 2,
+      "wins": 1,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 50.0,
+      "estimated_net_pnl_usdt": 0.27767614,
+      "average_net_pnl_usdt": 0.13883807,
+      "average_win_usdt": 0.52745473,
+      "average_loss_usdt": -0.24977859,
+      "profit_factor": 2.1117
+    },
+    {
+      "dimension": "symbol",
+      "group": "BMNRUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25018928,
+      "average_net_pnl_usdt": -0.25018928,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25018928,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "BTWUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25021851,
+      "average_net_pnl_usdt": -0.25021851,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25021851,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "CHIPUSDT",
+      "closed_trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "win_rate_pct": 100.0,
+      "estimated_net_pnl_usdt": 0.48309496,
+      "average_net_pnl_usdt": 0.48309496,
+      "average_win_usdt": 0.48309496,
+      "average_loss_usdt": null,
+      "profit_factor": null
+    },
+    {
+      "dimension": "symbol",
+      "group": "CSOPHLS2LUSDT",
+      "closed_trades": 2,
+      "wins": 0,
+      "losses": 2,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.50042933,
+      "average_net_pnl_usdt": -0.25021467,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25021467,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "DRAMUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25024864,
+      "average_net_pnl_usdt": -0.25024864,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25024864,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "ELSAUSDT",
+      "closed_trades": 2,
+      "wins": 1,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 50.0,
+      "estimated_net_pnl_usdt": 0.11459456,
+      "average_net_pnl_usdt": 0.05729728,
+      "average_win_usdt": 0.3644045,
+      "average_loss_usdt": -0.24980994,
+      "profit_factor": 1.4587
+    },
+    {
+      "dimension": "symbol",
+      "group": "ESPUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25019105,
+      "average_net_pnl_usdt": -0.25019105,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25019105,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "FETUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25019323,
+      "average_net_pnl_usdt": -0.25019323,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25019323,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "GEVUSDT",
+      "closed_trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "win_rate_pct": 100.0,
+      "estimated_net_pnl_usdt": 0.29823977,
+      "average_net_pnl_usdt": 0.29823977,
+      "average_win_usdt": 0.29823977,
+      "average_loss_usdt": null,
+      "profit_factor": null
+    },
+    {
+      "dimension": "symbol",
+      "group": "GRVTUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25022443,
+      "average_net_pnl_usdt": -0.25022443,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25022443,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "HMSTRUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.24973323,
+      "average_net_pnl_usdt": -0.24973323,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.24973323,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "HUMAUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25021191,
+      "average_net_pnl_usdt": -0.25021191,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25021191,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "ICNTUSDT",
+      "closed_trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "win_rate_pct": 100.0,
+      "estimated_net_pnl_usdt": 0.4893192,
+      "average_net_pnl_usdt": 0.4893192,
+      "average_win_usdt": 0.4893192,
+      "average_loss_usdt": null,
+      "profit_factor": null
+    },
+    {
+      "dimension": "symbol",
+      "group": "IDOLUSDT",
+      "closed_trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "win_rate_pct": 100.0,
+      "estimated_net_pnl_usdt": 0.48375351,
+      "average_net_pnl_usdt": 0.48375351,
+      "average_win_usdt": 0.48375351,
+      "average_loss_usdt": null,
+      "profit_factor": null
+    },
+    {
+      "dimension": "symbol",
+      "group": "INJUSDT",
+      "closed_trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "win_rate_pct": 100.0,
+      "estimated_net_pnl_usdt": 0.26969576,
+      "average_net_pnl_usdt": 0.26969576,
+      "average_win_usdt": 0.26969576,
+      "average_loss_usdt": null,
+      "profit_factor": null
+    },
+    {
+      "dimension": "symbol",
+      "group": "JCTUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25020103,
+      "average_net_pnl_usdt": -0.25020103,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25020103,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "KAVAUSDT",
+      "closed_trades": 2,
+      "wins": 1,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 50.0,
+      "estimated_net_pnl_usdt": 0.26362647,
+      "average_net_pnl_usdt": 0.13181324,
+      "average_win_usdt": 0.51386407,
+      "average_loss_usdt": -0.2502376,
+      "profit_factor": 2.0535
+    },
+    {
+      "dimension": "symbol",
+      "group": "KORUUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.24979843,
+      "average_net_pnl_usdt": -0.24979843,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.24979843,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "LIGHTUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.24980403,
+      "average_net_pnl_usdt": -0.24980403,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.24980403,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "MSTUUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25019073,
+      "average_net_pnl_usdt": -0.25019073,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25019073,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "MUUUSDT",
+      "closed_trades": 2,
+      "wins": 1,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 50.0,
+      "estimated_net_pnl_usdt": 0.02764733,
+      "average_net_pnl_usdt": 0.01382366,
+      "average_win_usdt": 0.27789556,
+      "average_loss_usdt": -0.25024823,
+      "profit_factor": 1.1105
+    },
+    {
+      "dimension": "symbol",
+      "group": "NIGHTUSDT",
+      "closed_trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "win_rate_pct": 100.0,
+      "estimated_net_pnl_usdt": 0.30078102,
+      "average_net_pnl_usdt": 0.30078102,
+      "average_win_usdt": 0.30078102,
+      "average_loss_usdt": null,
+      "profit_factor": null
+    },
+    {
+      "dimension": "symbol",
+      "group": "ONEUSDT",
+      "closed_trades": 2,
+      "wins": 1,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 50.0,
+      "estimated_net_pnl_usdt": 0.12054143,
+      "average_net_pnl_usdt": 0.06027072,
+      "average_win_usdt": 0.37073822,
+      "average_loss_usdt": -0.25019679,
+      "profit_factor": 1.4818
+    },
+    {
+      "dimension": "symbol",
+      "group": "PHAROSUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.24976268,
+      "average_net_pnl_usdt": -0.24976268,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.24976268,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "PIEVERSEUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.24977411,
+      "average_net_pnl_usdt": -0.24977411,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.24977411,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "POWERUSDT",
+      "closed_trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "win_rate_pct": 100.0,
+      "estimated_net_pnl_usdt": 0.35191211,
+      "average_net_pnl_usdt": 0.35191211,
+      "average_win_usdt": 0.35191211,
+      "average_loss_usdt": null,
+      "profit_factor": null
+    },
+    {
+      "dimension": "symbol",
+      "group": "SKDDUSDT",
+      "closed_trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "win_rate_pct": 100.0,
+      "estimated_net_pnl_usdt": 0.32562248,
+      "average_net_pnl_usdt": 0.32562248,
+      "average_win_usdt": 0.32562248,
+      "average_loss_usdt": null,
+      "profit_factor": null
+    },
+    {
+      "dimension": "symbol",
+      "group": "SNXUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.2502005,
+      "average_net_pnl_usdt": -0.2502005,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.2502005,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "SNXXUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25020059,
+      "average_net_pnl_usdt": -0.25020059,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25020059,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "SOXSUSDT",
+      "closed_trades": 3,
+      "wins": 0,
+      "losses": 3,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.75066888,
+      "average_net_pnl_usdt": -0.25022296,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25022296,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "SPACEUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.24978891,
+      "average_net_pnl_usdt": -0.24978891,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.24978891,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "UAIUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25022395,
+      "average_net_pnl_usdt": -0.25022395,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25022395,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "USELESSUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25021,
+      "average_net_pnl_usdt": -0.25021,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25021,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "UVXYUSDT",
+      "closed_trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "win_rate_pct": 100.0,
+      "estimated_net_pnl_usdt": 0.28913412,
+      "average_net_pnl_usdt": 0.28913412,
+      "average_win_usdt": 0.28913412,
+      "average_loss_usdt": null,
+      "profit_factor": null
+    },
+    {
+      "dimension": "symbol",
+      "group": "VANAUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.24979935,
+      "average_net_pnl_usdt": -0.24979935,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.24979935,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "VELVETUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.24975284,
+      "average_net_pnl_usdt": -0.24975284,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.24975284,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "VVVUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25019332,
+      "average_net_pnl_usdt": -0.25019332,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25019332,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "WLFIUSDT",
+      "closed_trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "win_rate_pct": 100.0,
+      "estimated_net_pnl_usdt": 0.31345609,
+      "average_net_pnl_usdt": 0.31345609,
+      "average_win_usdt": 0.31345609,
+      "average_loss_usdt": null,
+      "profit_factor": null
+    },
+    {
+      "dimension": "symbol",
+      "group": "XMRUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25023403,
+      "average_net_pnl_usdt": -0.25023403,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25023403,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "XPLUSDT",
+      "closed_trades": 2,
+      "wins": 0,
+      "losses": 2,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.50038857,
+      "average_net_pnl_usdt": -0.25019428,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25019428,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "ZHIPUUSDT",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "breakeven": 0,
+      "win_rate_pct": 0.0,
+      "estimated_net_pnl_usdt": -0.25023594,
+      "average_net_pnl_usdt": -0.25023594,
+      "average_win_usdt": null,
+      "average_loss_usdt": -0.25023594,
+      "profit_factor": 0.0
+    },
+    {
+      "dimension": "symbol",
+      "group": "ZKUSDT",
+      "closed_trades": 1,
+      "wins": 1,
+      "losses": 0,
+      "breakeven": 0,
+      "win_rate_pct": 100.0,
+      "estimated_net_pnl_usdt": 0.42193251,
+      "average_net_pnl_usdt": 0.42193251,
+      "average_win_usdt": 0.42193251,
+      "average_loss_usdt": null,
+      "profit_factor": null
+    }
+  ],
+  "trades": [
+    {
+      "signal_id": "93c9aad04348",
+      "symbol": "ONEUSDT",
+      "side": "short",
+      "opened_at": "2026-11-11T14:45:34.243466+00:00",
+      "closed_at": null,
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.37073822
+    },
+    {
+      "signal_id": "5521c5e60341",
+      "symbol": "SOXSUSDT",
+      "side": "short",
+      "opened_at": "2026-11-11T15:00:54.025365+00:00",
+      "closed_at": null,
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25020075
+    },
+    {
+      "signal_id": "dbf661ed5c6e",
+      "symbol": "DRAMUSDT",
+      "side": "short",
+      "opened_at": "2026-11-12T00:00:54.928077+00:00",
+      "closed_at": "2026-11-12T02:45:33.033137+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25024864
+    },
+    {
+      "signal_id": "9515853ce6de",
+      "symbol": "SOXSUSDT",
+      "side": "short",
+      "opened_at": "2026-11-12T03:15:35.307158+00:00",
+      "closed_at": "2026-11-12T03:30:43.672140+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25020326
+    },
+    {
+      "signal_id": "412f4501fc89",
+      "symbol": "SOXSUSDT",
+      "side": "short",
+      "opened_at": "2026-11-13T00:00:52.376606+00:00",
+      "closed_at": "2026-11-13T14:45:34.123131+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25026487
+    },
+    {
+      "signal_id": "405c6d2dd4d2",
+      "symbol": "HUMAUSDT",
+      "side": "short",
+      "opened_at": "2026-11-13T15:45:36.502285+00:00",
+      "closed_at": "2026-11-13T16:00:51.479674+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25021191
+    },
+    {
+      "signal_id": "37cf86179de4",
+      "symbol": "FETUSDT",
+      "side": "short",
+      "opened_at": "2026-11-14T00:00:50.535733+00:00",
+      "closed_at": "2026-11-14T00:15:44.853679+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25019323
+    },
+    {
+      "signal_id": "60bd34497617",
+      "symbol": "UAIUSDT",
+      "side": "short",
+      "opened_at": "2026-11-14T03:15:34.019504+00:00",
+      "closed_at": "2026-11-14T03:30:39.873685+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25022395
+    },
+    {
+      "signal_id": "05753547654b",
+      "symbol": "VVVUSDT",
+      "side": "short",
+      "opened_at": "2026-11-15T02:15:39.352216+00:00",
+      "closed_at": "2026-11-15T02:30:39.582849+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25019332
+    },
+    {
+      "signal_id": "025e1f94037b",
+      "symbol": "BEAMXUSDT",
+      "side": "short",
+      "opened_at": "2026-11-15T03:30:39.220228+00:00",
+      "closed_at": "2026-11-15T05:30:45.309381+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25018548
+    },
+    {
+      "signal_id": "059f8812dd6c",
+      "symbol": "XMRUSDT",
+      "side": "short",
+      "opened_at": "2026-11-16T00:00:59.845700+00:00",
+      "closed_at": "2026-11-16T02:30:52.527502+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25023403
+    },
+    {
+      "signal_id": "0a718b71d453",
+      "symbol": "NIGHTUSDT",
+      "side": "short",
+      "opened_at": "2026-11-16T02:35:29.381128+00:00",
+      "closed_at": "2026-11-16T04:00:49.067171+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.30078102
+    },
+    {
+      "signal_id": "c32ec4343c07",
+      "symbol": "SNXXUSDT",
+      "side": "short",
+      "opened_at": "2026-11-17T00:15:39.858452+00:00",
+      "closed_at": "2026-11-17T00:30:53.043233+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25020059
+    },
+    {
+      "signal_id": "9686c0a0ca23",
+      "symbol": "CSOPHLS2LUSDT",
+      "side": "short",
+      "opened_at": "2026-11-17T01:00:54.839189+00:00",
+      "closed_at": "2026-11-17T01:15:33.499017+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25024267
+    },
+    {
+      "signal_id": "c697a5baf7de",
+      "symbol": "ASTERUSDT",
+      "side": "short",
+      "opened_at": "2026-11-18T00:00:55.149044+00:00",
+      "closed_at": "2026-11-18T17:15:41.181690+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.62457336
+    },
+    {
+      "signal_id": "8aee4756a94f",
+      "symbol": "USELESSUSDT",
+      "side": "short",
+      "opened_at": "2026-11-18T17:20:37.240167+00:00",
+      "closed_at": "2026-11-18T17:30:48.773618+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25021
+    },
+    {
+      "signal_id": "dedefb870fee",
+      "symbol": "JCTUSDT",
+      "side": "short",
+      "opened_at": "2026-11-19T00:15:38.955097+00:00",
+      "closed_at": "2026-11-19T00:45:36.200465+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25020103
+    },
+    {
+      "signal_id": "b6f5d8071c80",
+      "symbol": "BTWUSDT",
+      "side": "short",
+      "opened_at": "2026-11-19T01:15:51.681558+00:00",
+      "closed_at": "2026-11-19T01:30:45.221361+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25021851
+    },
+    {
+      "signal_id": "5a9b330a014e",
+      "symbol": "KAVAUSDT",
+      "side": "short",
+      "opened_at": "2026-11-20T00:01:03.359343+00:00",
+      "closed_at": "2026-11-20T00:15:34.203800+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.2502376
+    },
+    {
+      "signal_id": "70c6442d2daf",
+      "symbol": "INJUSDT",
+      "side": "short",
+      "opened_at": "2026-11-20T01:15:35.745598+00:00",
+      "closed_at": "2026-11-20T02:00:50.037578+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.26969576
+    },
+    {
+      "signal_id": "ee8bad114caf",
+      "symbol": "VELVETUSDT",
+      "side": "long",
+      "opened_at": "2026-11-21T00:00:52.445082+00:00",
+      "closed_at": "2026-11-21T03:45:32.581037+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.24975284
+    },
+    {
+      "signal_id": "1af8b55274c7",
+      "symbol": "HMSTRUSDT",
+      "side": "long",
+      "opened_at": "2026-11-21T03:50:37.286579+00:00",
+      "closed_at": "2026-11-24T08:15:34.277643+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.24973323
+    },
+    {
+      "signal_id": "8bf61f2d7d47",
+      "symbol": "ICNTUSDT",
+      "side": "long",
+      "opened_at": "2026-11-24T08:30:44.576223+00:00",
+      "closed_at": "2026-11-24T08:45:43.192276+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.4893192
+    },
+    {
+      "signal_id": "30e831431553",
+      "symbol": "IDOLUSDT",
+      "side": "long",
+      "opened_at": "2026-11-24T10:15:36.870299+00:00",
+      "closed_at": "2026-11-24T11:15:35.289587+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.48375351
+    },
+    {
+      "signal_id": "cf85fc8126a9",
+      "symbol": "UVXYUSDT",
+      "side": "short",
+      "opened_at": "2026-11-25T00:30:45.680768+00:00",
+      "closed_at": "2026-11-25T01:15:35.046895+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.28913412
+    },
+    {
+      "signal_id": "d387879bea98",
+      "symbol": "PHAROSUSDT",
+      "side": "long",
+      "opened_at": "2026-11-25T01:30:42.406149+00:00",
+      "closed_at": "2026-11-25T01:45:30.643553+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.24976268
+    },
+    {
+      "signal_id": "c7825aca0502",
+      "symbol": "BMNRUSDT",
+      "side": "short",
+      "opened_at": "2026-11-26T00:00:55.201429+00:00",
+      "closed_at": "2026-11-26T00:15:32.473986+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25018928
+    },
+    {
+      "signal_id": "154a58f4945e",
+      "symbol": "BLURUSDT",
+      "side": "long",
+      "opened_at": "2026-11-26T02:45:31.700105+00:00",
+      "closed_at": "2026-11-26T03:30:51.711657+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.24977859
+    },
+    {
+      "signal_id": "9f286adc56ab",
+      "symbol": "ELSAUSDT",
+      "side": "long",
+      "opened_at": "2026-11-27T02:00:51.238648+00:00",
+      "closed_at": "2026-11-27T02:15:37.588332+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.3644045
+    },
+    {
+      "signal_id": "59191effb9ae",
+      "symbol": "PIEVERSEUSDT",
+      "side": "long",
+      "opened_at": "2026-11-27T09:15:35.104988+00:00",
+      "closed_at": "2026-11-27T09:30:48.158912+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.24977411
+    },
+    {
+      "signal_id": "afb0e494a3a4",
+      "symbol": "KAVAUSDT",
+      "side": "short",
+      "opened_at": "2026-11-28T00:15:36.093436+00:00",
+      "closed_at": "2026-11-28T03:00:50.834476+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.51386407
+    },
+    {
+      "signal_id": "55aa641f9de1",
+      "symbol": "BLURUSDT",
+      "side": "short",
+      "opened_at": "2026-11-28T03:15:43.149389+00:00",
+      "closed_at": "2026-11-28T03:30:44.097718+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.52745473
+    },
+    {
+      "signal_id": "132cbd686dcd",
+      "symbol": "ONEUSDT",
+      "side": "short",
+      "opened_at": "2026-11-29T02:00:51.900699+00:00",
+      "closed_at": "2026-11-29T05:15:35.038744+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25019679
+    },
+    {
+      "signal_id": "5a4e678c6292",
+      "symbol": "BLESSUSDT",
+      "side": "short",
+      "opened_at": "2026-11-29T07:15:36.775642+00:00",
+      "closed_at": "2026-11-29T07:30:48.239371+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25019347
+    },
+    {
+      "signal_id": "cac830fae80d",
+      "symbol": "ARIAUSDT",
+      "side": "long",
+      "opened_at": "2026-11-30T07:00:56.952430+00:00",
+      "closed_at": "2026-11-30T07:15:36.918457+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.24979443
+    },
+    {
+      "signal_id": "e31435da89d5",
+      "symbol": "SPACEUSDT",
+      "side": "long",
+      "opened_at": "2026-11-30T08:45:34.233592+00:00",
+      "closed_at": "2026-11-30T09:00:55.309967+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.24978891
+    },
+    {
+      "signal_id": "2c4f9289578d",
+      "symbol": "MUUUSDT",
+      "side": "short",
+      "opened_at": "2026-12-01T00:01:06.202046+00:00",
+      "closed_at": "2026-12-01T01:15:34.612938+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25024823
+    },
+    {
+      "signal_id": "431ea48ea04c",
+      "symbol": "ELSAUSDT",
+      "side": "long",
+      "opened_at": "2026-12-01T03:00:57.111022+00:00",
+      "closed_at": "2026-12-01T03:15:41.345061+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.24980994
+    },
+    {
+      "signal_id": "07f0edde50db",
+      "symbol": "VANAUSDT",
+      "side": "long",
+      "opened_at": "2026-12-02T00:00:55.440893+00:00",
+      "closed_at": "2026-12-02T00:15:38.077602+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.24979935
+    },
+    {
+      "signal_id": "b8fb9d6af16d",
+      "symbol": "LIGHTUSDT",
+      "side": "long",
+      "opened_at": "2026-12-02T06:45:36.978926+00:00",
+      "closed_at": "2026-12-02T07:15:35.665660+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.24980403
+    },
+    {
+      "signal_id": "7558e67a2b88",
+      "symbol": "WLFIUSDT",
+      "side": "short",
+      "opened_at": "2026-12-03T01:15:34.487883+00:00",
+      "closed_at": "2026-12-03T01:30:43.564619+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.31345609
+    },
+    {
+      "signal_id": "e1a4fa606012",
+      "symbol": "ZHIPUUSDT",
+      "side": "short",
+      "opened_at": "2026-12-03T06:30:46.529032+00:00",
+      "closed_at": "2026-12-03T06:45:35.061019+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25023594
+    },
+    {
+      "signal_id": "c2f81d70bb7d",
+      "symbol": "SKDDUSDT",
+      "side": "short",
+      "opened_at": "2026-12-04T00:15:38.421004+00:00",
+      "closed_at": "2026-12-04T00:30:58.107456+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.32562248
+    },
+    {
+      "signal_id": "cd249de74105",
+      "symbol": "ATOMUSDT",
+      "side": "short",
+      "opened_at": "2026-12-04T01:17:46.922105+00:00",
+      "closed_at": "2026-12-04T01:30:56.168583+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.1706837
+    },
+    {
+      "signal_id": "7e9177852d0c",
+      "symbol": "MUUUSDT",
+      "side": "short",
+      "opened_at": "2026-12-05T02:30:43.473826+00:00",
+      "closed_at": "2026-12-05T02:45:33.620106+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.27789556
+    },
+    {
+      "signal_id": "c6767df39d3b",
+      "symbol": "GRVTUSDT",
+      "side": "short",
+      "opened_at": "2026-12-05T03:00:54.882031+00:00",
+      "closed_at": "2026-12-05T03:15:40.595050+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25022443
+    },
+    {
+      "signal_id": "a45bad40e060",
+      "symbol": "SNXUSDT",
+      "side": "short",
+      "opened_at": "2026-12-06T01:30:43.722668+00:00",
+      "closed_at": "2026-12-06T03:00:54.410425+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.2502005
+    },
+    {
+      "signal_id": "cb9be0256683",
+      "symbol": "XPLUSDT",
+      "side": "short",
+      "opened_at": "2026-12-06T03:15:32.985259+00:00",
+      "closed_at": "2026-12-06T03:30:43.094813+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25020327
+    },
+    {
+      "signal_id": "d0f06ab93d25",
+      "symbol": "XPLUSDT",
+      "side": "short",
+      "opened_at": "2026-12-07T01:30:45.019702+00:00",
+      "closed_at": "2026-12-07T01:45:29.989124+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.2501853
+    },
+    {
+      "signal_id": "2fae90ba3f1f",
+      "symbol": "BLESSUSDT",
+      "side": "short",
+      "opened_at": "2026-12-07T02:00:49.774532+00:00",
+      "closed_at": "2026-12-07T04:30:40.611638+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25024528
+    },
+    {
+      "signal_id": "8ef48a7c6381",
+      "symbol": "GEVUSDT",
+      "side": "long",
+      "opened_at": "2026-12-08T00:00:53.941726+00:00",
+      "closed_at": "2026-12-08T02:45:35.503607+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.29823977
+    },
+    {
+      "signal_id": "78b852937412",
+      "symbol": "ESPUSDT",
+      "side": "short",
+      "opened_at": "2026-12-08T06:00:52.709566+00:00",
+      "closed_at": "2026-12-08T06:15:35.741454+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25019105
+    },
+    {
+      "signal_id": "738f0410762f",
+      "symbol": "POWERUSDT",
+      "side": "short",
+      "opened_at": "2026-12-09T00:15:35.357355+00:00",
+      "closed_at": "2026-12-09T00:45:42.662606+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.35191211
+    },
+    {
+      "signal_id": "7febc26bcc26",
+      "symbol": "ZKUSDT",
+      "side": "short",
+      "opened_at": "2026-12-09T02:15:37.287915+00:00",
+      "closed_at": "2026-12-09T03:30:52.020049+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.42193251
+    },
+    {
+      "signal_id": "454269a5463d",
+      "symbol": "KORUUSDT",
+      "side": "long",
+      "opened_at": "2026-12-10T01:15:38.199139+00:00",
+      "closed_at": "2026-12-10T01:30:47.564463+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.24979843
+    },
+    {
+      "signal_id": "c1db497bc781",
+      "symbol": "CSOPHLS2LUSDT",
+      "side": "short",
+      "opened_at": "2026-12-10T03:00:54.977983+00:00",
+      "closed_at": "2026-12-10T03:30:44.148872+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25018666
+    },
+    {
+      "signal_id": "cae314c61dc8",
+      "symbol": "MSTUUSDT",
+      "side": "short",
+      "opened_at": "2026-12-11T01:00:51.976902+00:00",
+      "closed_at": "2026-12-11T01:15:39.752990+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25019073
+    },
+    {
+      "signal_id": "682d8729c18c",
+      "symbol": "CHIPUSDT",
+      "side": "short",
+      "opened_at": "2026-12-11T01:20:44.898468+00:00",
+      "closed_at": "2026-12-11T01:45:32.892335+00:00",
+      "reason": "tp",
+      "estimated_net_pnl_usdt": 0.48309496
+    },
+    {
+      "signal_id": "4403901c729f",
+      "symbol": "1000PEPEUSDT",
+      "side": "short",
+      "opened_at": "2026-12-12T00:00:53.077415+00:00",
+      "closed_at": "2026-12-12T00:15:43.560820+00:00",
+      "reason": "stop",
+      "estimated_net_pnl_usdt": -0.25022867
+    }
+  ]
+}
