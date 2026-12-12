@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-12T05:21:08.257640+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "RIVERUSDT",
+      "score": 94,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.9924,
+      "volume_ratio": 4.72,
+      "breakout_pct": 1.43,
+      "range_width_pct": 7.96,
+      "change_24h_pct": 48.82,
+      "quote_volume_24h": 8761040.958401,
+      "resistance": 0.9784,
+      "candle_open_ms": 1797051600000
+    },
+    {
+      "symbol": "ZECUSDT",
+      "score": 86,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 738.68,
+      "volume_ratio": 2.65,
+      "breakout_pct": 0.75,
+      "range_width_pct": 5.78,
+      "change_24h_pct": -0.21,
+      "quote_volume_24h": 67315987.54136,
+      "resistance": 733.18,
+      "candle_open_ms": 1797051600000
+    }
+  ]
+}
