@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-12T00:26:19.252655+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ENAUSDT",
+      "score": 78,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.09671,
+      "reference_stop": 0.09603,
+      "reference_target": 0.09807,
+      "reference_rr": 2,
+      "risk_pct": 0.7,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.09645,
+      "volume_ratio": 2.61,
+      "breakout_pct": -0.27,
+      "range_width_pct": 2.19,
+      "change_24h_pct": 3.51,
+      "quote_volume_24h": 7362613.71929,
+      "resistance": 0.09671,
+      "candle_open_ms": 1797033600000
+    }
+  ]
+}
