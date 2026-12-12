@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-12T20:55:48.476838+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "QNTUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 123.24,
+      "volume_ratio": 16.23,
+      "breakout_pct": 6.5,
+      "range_width_pct": 3.81,
+      "change_24h_pct": 10.7,
+      "quote_volume_24h": 1119079.709,
+      "resistance": 115.72,
+      "candle_open_ms": 1797107400000
+    },
+    {
+      "symbol": "PREDICTUSDT",
+      "score": 70,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 5.58,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 0.8674,
+      "volume_ratio": 2.28,
+      "breakout_pct": -0.36,
+      "range_width_pct": 7.6,
+      "change_24h_pct": 1.79,
+      "quote_volume_24h": 1566709.4912,
+      "resistance": 0.8705,
+      "candle_open_ms": 1797107400000
+    }
+  ]
+}
