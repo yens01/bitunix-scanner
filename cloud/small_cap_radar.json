@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-12T17:41:11.168630+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "PONSUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.1576,
+      "volume_ratio": 10.34,
+      "breakout_pct": 10.99,
+      "range_width_pct": 10.33,
+      "change_24h_pct": 30.71,
+      "quote_volume_24h": 1684498.2019,
+      "resistance": 0.142,
+      "candle_open_ms": 1797095700000
+    },
+    {
+      "symbol": "HBARUSDT",
+      "score": 62,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.04727,
+      "reference_stop": 0.04697,
+      "reference_target": 0.04787,
+      "reference_rr": 2,
+      "risk_pct": 0.63,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.04708,
+      "volume_ratio": 1.62,
+      "breakout_pct": -0.4,
+      "range_width_pct": 1.13,
+      "change_24h_pct": 0.77,
+      "quote_volume_24h": 1433650.15273,
+      "resistance": 0.04727,
+      "candle_open_ms": 1797095700000
+    }
+  ]
+}
