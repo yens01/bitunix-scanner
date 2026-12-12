@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-12T06:51:01.955095+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "HEIUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.04748,
+      "volume_ratio": 124.81,
+      "breakout_pct": 9.75,
+      "range_width_pct": 5.98,
+      "change_24h_pct": 20.17,
+      "quote_volume_24h": 984160.798751,
+      "resistance": 0.04326,
+      "candle_open_ms": 1797057000000
+    },
+    {
+      "symbol": "OKBUSDT",
+      "score": 80,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 87.97,
+      "volume_ratio": 3.71,
+      "breakout_pct": 1.15,
+      "range_width_pct": 4.42,
+      "change_24h_pct": 9.03,
+      "quote_volume_24h": 650843.4361,
+      "resistance": 86.97,
+      "candle_open_ms": 1797057000000
+    }
+  ]
+}
