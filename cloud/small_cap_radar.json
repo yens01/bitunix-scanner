@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-12T16:31:25.849593+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "TSLAUSDT",
+      "score": 65,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 353.33,
+      "reference_stop": 352.06,
+      "reference_target": 355.87,
+      "reference_rr": 2,
+      "risk_pct": 0.36,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 352.2,
+      "volume_ratio": 1.82,
+      "breakout_pct": -0.32,
+      "range_width_pct": 0.51,
+      "change_24h_pct": 0.96,
+      "quote_volume_24h": 2885980.6158,
+      "resistance": 353.33,
+      "candle_open_ms": 1797092100000
+    },
+    {
+      "symbol": "XAGUSDT",
+      "score": 65,
+      "stage": "潛伏",
+      "entry_status": "等待回踩",
+      "entry_reason": "價格回測先前壓力；需再次確認支撐",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 0.14,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 43.86,
+      "volume_ratio": 1.5,
+      "breakout_pct": -0.05,
+      "range_width_pct": 0.18,
+      "change_24h_pct": 1.18,
+      "quote_volume_24h": 4726348.64684,
+      "resistance": 43.88,
+      "candle_open_ms": 1797092100000
+    }
+  ]
+}
