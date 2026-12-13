@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-13T16:31:11.898058+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "1000PEPEUSDT",
+      "score": 87,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 0.0036684,
+      "reference_stop": 0.0036296,
+      "reference_target": 0.003746,
+      "reference_rr": 2,
+      "risk_pct": 1.06,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.0036702,
+      "volume_ratio": 2.4,
+      "breakout_pct": 0.05,
+      "range_width_pct": 2.05,
+      "change_24h_pct": 1.06,
+      "quote_volume_24h": 7599109.4514575,
+      "resistance": 0.0036684,
+      "candle_open_ms": 1797178500000
+    },
+    {
+      "symbol": "CRCLUSDT",
+      "score": 67,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 45.71,
+      "reference_stop": 45.43,
+      "reference_target": 46.27,
+      "reference_rr": 2,
+      "risk_pct": 0.61,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 45.5,
+      "volume_ratio": 2.65,
+      "breakout_pct": -0.46,
+      "range_width_pct": 0.91,
+      "change_24h_pct": -0.7,
+      "quote_volume_24h": 1379126.0207,
+      "resistance": 45.71,
+      "candle_open_ms": 1797178500000
+    }
+  ]
+}
