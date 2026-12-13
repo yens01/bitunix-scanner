@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-13T13:16:05.618494+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "PIEVERSEUSDT",
+      "score": 88,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 4.7682,
+      "volume_ratio": 5.8,
+      "breakout_pct": 0.86,
+      "range_width_pct": 5.73,
+      "change_24h_pct": 8.0,
+      "quote_volume_24h": 4073749.5275,
+      "resistance": 4.7274,
+      "candle_open_ms": 1797166800000
+    },
+    {
+      "symbol": "1000PEPEUSDT",
+      "score": 68,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.003665,
+      "reference_stop": 0.0035948,
+      "reference_target": 0.0038054,
+      "reference_rr": 2,
+      "risk_pct": 1.92,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.003636,
+      "volume_ratio": 1.75,
+      "breakout_pct": -0.79,
+      "range_width_pct": 2.38,
+      "change_24h_pct": 0.85,
+      "quote_volume_24h": 7599671.7748754,
+      "resistance": 0.003665,
+      "candle_open_ms": 1797166800000
+    }
+  ]
+}
