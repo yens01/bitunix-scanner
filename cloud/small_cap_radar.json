@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-13T20:26:01.096329+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "XAGUSDT",
+      "score": 85,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 0.09,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 43.95,
+      "volume_ratio": 23.49,
+      "breakout_pct": -0.07,
+      "range_width_pct": 0.32,
+      "change_24h_pct": 0.18,
+      "quote_volume_24h": 1763472.04095,
+      "resistance": 43.98,
+      "candle_open_ms": 1797192000000
+    },
+    {
+      "symbol": "XMRUSDT",
+      "score": 65,
+      "stage": "潛伏",
+      "entry_status": "突破失敗",
+      "entry_reason": "前一根曾站上壓力，最新收盤跌回原壓力下方",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 2.24,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 343.42,
+      "volume_ratio": 1.8,
+      "breakout_pct": -0.73,
+      "range_width_pct": 3.63,
+      "change_24h_pct": 2.98,
+      "quote_volume_24h": 1468757.83061,
+      "resistance": 345.96,
+      "candle_open_ms": 1797192000000
+    }
+  ]
+}
