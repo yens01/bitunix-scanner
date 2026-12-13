@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-13T04:31:16.263702+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "FIGHTUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.033079,
+      "volume_ratio": 12.03,
+      "breakout_pct": 2.73,
+      "range_width_pct": 12.03,
+      "change_24h_pct": 6.86,
+      "quote_volume_24h": 3422063.786608,
+      "resistance": 0.032201,
+      "candle_open_ms": 1797135300000
+    }
+  ]
+}
