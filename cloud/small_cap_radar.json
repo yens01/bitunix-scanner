@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-14T19:05:56.206386+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "STRKUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.04185,
+      "volume_ratio": 8.0,
+      "breakout_pct": 3.69,
+      "range_width_pct": 6.8,
+      "change_24h_pct": 8.89,
+      "quote_volume_24h": 8546818.926509,
+      "resistance": 0.04036,
+      "candle_open_ms": 1797273900000
+    },
+    {
+      "symbol": "CLUSDT",
+      "score": 70,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 77.73,
+      "reference_stop": 77.01,
+      "reference_target": 79.17,
+      "reference_rr": 2,
+      "risk_pct": 0.93,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 77.33,
+      "volume_ratio": 1.93,
+      "breakout_pct": -0.51,
+      "range_width_pct": 1.05,
+      "change_24h_pct": 1.31,
+      "quote_volume_24h": 10168272.711,
+      "resistance": 77.73,
+      "candle_open_ms": 1797273900000
+    }
+  ]
+}
