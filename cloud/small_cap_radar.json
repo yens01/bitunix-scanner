@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-14T16:35:56.091953+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "CLUSDT",
+      "score": 66,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 77.73,
+      "reference_stop": 77.01,
+      "reference_target": 79.17,
+      "reference_rr": 2,
+      "risk_pct": 0.93,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 77.08,
+      "volume_ratio": 1.57,
+      "breakout_pct": -0.84,
+      "range_width_pct": 1.0,
+      "change_24h_pct": 0.71,
+      "quote_volume_24h": 9396212.299,
+      "resistance": 77.73,
+      "candle_open_ms": 1797264900000
+    },
+    {
+      "symbol": "SAMSUNGUSDT",
+      "score": 62,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 137.34,
+      "reference_stop": 135.36,
+      "reference_target": 141.3,
+      "reference_rr": 2,
+      "risk_pct": 1.44,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 135.9,
+      "volume_ratio": 1.9,
+      "breakout_pct": -1.05,
+      "range_width_pct": 3.43,
+      "change_24h_pct": -1.96,
+      "quote_volume_24h": 3983071.7581,
+      "resistance": 137.34,
+      "candle_open_ms": 1797264900000
+    }
+  ]
+}
