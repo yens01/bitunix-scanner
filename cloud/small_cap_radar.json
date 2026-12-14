@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-14T06:05:55.223082+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "CFXUSDT",
+      "score": 69,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 0.0288,
+      "reference_stop": 0.02812,
+      "reference_target": 0.03016,
+      "reference_rr": 2,
+      "risk_pct": 2.36,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.02899,
+      "volume_ratio": 1.89,
+      "breakout_pct": 0.66,
+      "range_width_pct": 7.66,
+      "change_24h_pct": 7.6,
+      "quote_volume_24h": 2172247.46035,
+      "resistance": 0.0288,
+      "candle_open_ms": 1797227100000
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "score": 60,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 4.9726,
+      "reference_stop": 4.8412,
+      "reference_target": 5.2354,
+      "reference_rr": 2,
+      "risk_pct": 2.64,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 4.936,
+      "volume_ratio": 1.78,
+      "breakout_pct": -0.74,
+      "range_width_pct": 3.45,
+      "change_24h_pct": 6.67,
+      "quote_volume_24h": 3085647.8816,
+      "resistance": 4.9726,
+      "candle_open_ms": 1797227100000
+    }
+  ]
+}
