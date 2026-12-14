@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-14T17:05:54.820645+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SOXSUSDT",
+      "score": 70,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 6.07,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 50.12,
+      "volume_ratio": 1.7,
+      "breakout_pct": 0.8,
+      "range_width_pct": 9.37,
+      "change_24h_pct": 4.97,
+      "quote_volume_24h": 28276282.0487,
+      "resistance": 49.72,
+      "candle_open_ms": 1797266700000
+    }
+  ]
+}
