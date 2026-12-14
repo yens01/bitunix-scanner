@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-14T18:01:47.145863+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "STRKUSDT",
+      "score": 68,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 0.03974,
+      "reference_stop": 0.0382,
+      "reference_target": 0.04282,
+      "reference_rr": 2,
+      "risk_pct": 3.88,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.04008,
+      "volume_ratio": 1.52,
+      "breakout_pct": 0.86,
+      "range_width_pct": 5.16,
+      "change_24h_pct": 6.92,
+      "quote_volume_24h": 7188254.849404,
+      "resistance": 0.03974,
+      "candle_open_ms": 1797270300000
+    }
+  ]
+}
