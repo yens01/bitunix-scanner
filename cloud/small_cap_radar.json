@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-14T04:35:50.998821+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "EDENUSDT",
+      "score": 75,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.13988,
+      "volume_ratio": 2.53,
+      "breakout_pct": 0.06,
+      "range_width_pct": 12.12,
+      "change_24h_pct": 75.14,
+      "quote_volume_24h": 18548186.17154,
+      "resistance": 0.1398,
+      "candle_open_ms": 1797221700000
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "score": 62,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.2184,
+      "reference_stop": 0.2156,
+      "reference_target": 0.224,
+      "reference_rr": 2,
+      "risk_pct": 1.28,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.2165,
+      "volume_ratio": 1.58,
+      "breakout_pct": -0.87,
+      "range_width_pct": 3.02,
+      "change_24h_pct": 1.22,
+      "quote_volume_24h": 2505104.75325,
+      "resistance": 0.2184,
+      "candle_open_ms": 1797221700000
+    }
+  ]
+}
