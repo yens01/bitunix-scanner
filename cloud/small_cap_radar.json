@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-14T05:51:09.578363+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "PIUSDT",
+      "score": 79,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.0658,
+      "volume_ratio": 3.56,
+      "breakout_pct": 0.38,
+      "range_width_pct": 11.29,
+      "change_24h_pct": 19.91,
+      "quote_volume_24h": 1302736.87619,
+      "resistance": 0.06555,
+      "candle_open_ms": 1797226200000
+    },
+    {
+      "symbol": "BZUSDT",
+      "score": 64,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 84.16,
+      "reference_stop": 83.89,
+      "reference_target": 84.7,
+      "reference_rr": 2,
+      "risk_pct": 0.32,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 84.0,
+      "volume_ratio": 1.73,
+      "breakout_pct": -0.19,
+      "range_width_pct": 0.94,
+      "change_24h_pct": 0.99,
+      "quote_volume_24h": 2215819.53977,
+      "resistance": 84.16,
+      "candle_open_ms": 1797226200000
+    }
+  ]
+}
