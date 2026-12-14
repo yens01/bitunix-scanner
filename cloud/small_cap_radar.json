@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-14T02:05:51.665465+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SOXSUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 49.36,
+      "volume_ratio": 11.43,
+      "breakout_pct": 2.11,
+      "range_width_pct": 1.9,
+      "change_24h_pct": 3.42,
+      "quote_volume_24h": 5735264.8686,
+      "resistance": 48.34,
+      "candle_open_ms": 1797212700000
+    },
+    {
+      "symbol": "1000PEPEUSDT",
+      "score": 68,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.0036699,
+      "reference_stop": 0.0036276,
+      "reference_target": 0.0037545,
+      "reference_rr": 2,
+      "risk_pct": 1.15,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.0036288,
+      "volume_ratio": 1.79,
+      "breakout_pct": -1.12,
+      "range_width_pct": 1.98,
+      "change_24h_pct": 1.12,
+      "quote_volume_24h": 6414842.8063039,
+      "resistance": 0.0036699,
+      "candle_open_ms": 1797212700000
+    }
+  ]
+}
