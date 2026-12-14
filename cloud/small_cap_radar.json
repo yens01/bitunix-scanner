@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-14T04:51:17.937079+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "HBARUSDT",
+      "score": 85,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.04819,
+      "reference_stop": 0.04757,
+      "reference_target": 0.04943,
+      "reference_rr": 2,
+      "risk_pct": 1.29,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.04782,
+      "volume_ratio": 34.6,
+      "breakout_pct": -0.77,
+      "range_width_pct": 2.27,
+      "change_24h_pct": 1.61,
+      "quote_volume_24h": 1924617.40067,
+      "resistance": 0.04819,
+      "candle_open_ms": 1797222600000
+    },
+    {
+      "symbol": "PUMPFUNUSDT",
+      "score": 71,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 0.002488,
+      "reference_stop": 0.002457,
+      "reference_target": 0.00255,
+      "reference_rr": 2,
+      "risk_pct": 1.25,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 0.002474,
+      "volume_ratio": 2.34,
+      "breakout_pct": -0.56,
+      "range_width_pct": 3.58,
+      "change_24h_pct": 4.07,
+      "quote_volume_24h": 2582424.25116,
+      "resistance": 0.002488,
+      "candle_open_ms": 1797222600000
+    }
+  ]
+}
