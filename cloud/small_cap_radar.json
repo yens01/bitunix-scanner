@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-15T01:46:30.420165+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ZHIPUUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 57.57,
+      "volume_ratio": 29.3,
+      "breakout_pct": 1.3,
+      "range_width_pct": 3.67,
+      "change_24h_pct": 8.25,
+      "quote_volume_24h": 2082232.2497,
+      "resistance": 56.83,
+      "candle_open_ms": 1797298200000
+    }
+  ]
+}
