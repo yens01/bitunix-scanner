@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-15T03:16:10.092313+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ZHIPUUSDT",
+      "score": 88,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 61.08,
+      "volume_ratio": 5.82,
+      "breakout_pct": 5.46,
+      "range_width_pct": 5.65,
+      "change_24h_pct": 14.04,
+      "quote_volume_24h": 2169068.2301,
+      "resistance": 57.92,
+      "candle_open_ms": 1797303600000
+    },
+    {
+      "symbol": "MONUSDT",
+      "score": 86,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.00774,
+      "volume_ratio": 5.13,
+      "breakout_pct": 2.93,
+      "range_width_pct": 5.17,
+      "change_24h_pct": 10.52,
+      "quote_volume_24h": 1056938.73692,
+      "resistance": 0.00752,
+      "candle_open_ms": 1797303600000
+    }
+  ]
+}
