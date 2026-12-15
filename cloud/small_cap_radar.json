@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-15T07:06:41.457922+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "STRKUSDT",
+      "score": 74,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 4.57,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 0.04081,
+      "volume_ratio": 2.02,
+      "breakout_pct": 1.29,
+      "range_width_pct": 5.0,
+      "change_24h_pct": 7.51,
+      "quote_volume_24h": 11029515.689493,
+      "resistance": 0.04029,
+      "candle_open_ms": 1797317100000
+    },
+    {
+      "symbol": "MIRAUSDT",
+      "score": 69,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 10.71,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 0.03194,
+      "volume_ratio": 1.6,
+      "breakout_pct": 1.2,
+      "range_width_pct": 13.89,
+      "change_24h_pct": 1.91,
+      "quote_volume_24h": 9980923.44458,
+      "resistance": 0.03156,
+      "candle_open_ms": 1797317100000
+    }
+  ]
+}
