@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-15T18:02:03.898014+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "BASEDUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.04795,
+      "volume_ratio": 26.64,
+      "breakout_pct": 7.9,
+      "range_width_pct": 8.79,
+      "change_24h_pct": 13.44,
+      "quote_volume_24h": 547768.89811,
+      "resistance": 0.04444,
+      "candle_open_ms": 1797356700000
+    },
+    {
+      "symbol": "XAUUSDT",
+      "score": 77,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 3718.11,
+      "reference_stop": 3698.36,
+      "reference_target": 3757.61,
+      "reference_rr": 2,
+      "risk_pct": 0.53,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 3725.1,
+      "volume_ratio": 1.62,
+      "breakout_pct": 0.19,
+      "range_width_pct": 1.09,
+      "change_24h_pct": 1.75,
+      "quote_volume_24h": 55267547.88829,
+      "resistance": 3718.11,
+      "candle_open_ms": 1797356700000
+    }
+  ]
+}
