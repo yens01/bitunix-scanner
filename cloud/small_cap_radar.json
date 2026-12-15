@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-15T05:36:29.186871+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "INTCUSDT",
+      "score": 64,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 52.56,
+      "reference_stop": 51.94,
+      "reference_target": 53.8,
+      "reference_rr": 2,
+      "risk_pct": 1.18,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 52.49,
+      "volume_ratio": 2.66,
+      "breakout_pct": -0.13,
+      "range_width_pct": 1.29,
+      "change_24h_pct": -3.52,
+      "quote_volume_24h": 7706080.8071,
+      "resistance": 52.56,
+      "candle_open_ms": 1797311700000
+    }
+  ]
+}
