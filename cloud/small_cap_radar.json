@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-15T08:31:33.466605+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "CLUSDT",
+      "score": 79,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 77.48,
+      "reference_stop": 76.68,
+      "reference_target": 79.08,
+      "reference_rr": 2,
+      "risk_pct": 1.03,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 76.75,
+      "volume_ratio": 3.36,
+      "breakout_pct": -0.94,
+      "range_width_pct": 0.94,
+      "change_24h_pct": -0.65,
+      "quote_volume_24h": 12356865.673,
+      "resistance": 77.48,
+      "candle_open_ms": 1797322500000
+    },
+    {
+      "symbol": "TSLAUSDT",
+      "score": 65,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": 0.26,
+      "plan_note": "停損距離不合理或突破失敗，不提供進場計畫",
+      "last_closed_price": 366.52,
+      "volume_ratio": 1.53,
+      "breakout_pct": -0.15,
+      "range_width_pct": 0.98,
+      "change_24h_pct": 3.13,
+      "quote_volume_24h": 7891734.1797,
+      "resistance": 367.08,
+      "candle_open_ms": 1797322500000
+    }
+  ]
+}
