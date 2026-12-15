@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-15T22:06:03.544749+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SOXSUSDT",
+      "score": 75,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 53.93,
+      "volume_ratio": 2.42,
+      "breakout_pct": 0.06,
+      "range_width_pct": 9.24,
+      "change_24h_pct": 3.51,
+      "quote_volume_24h": 39849710.8432,
+      "resistance": 53.9,
+      "candle_open_ms": 1797371100000
+    }
+  ]
+}
