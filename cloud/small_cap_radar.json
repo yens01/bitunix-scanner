@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-15T00:56:24.417905+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "PREDICTUSDT",
+      "score": 74,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.7245,
+      "volume_ratio": 2.3,
+      "breakout_pct": 2.24,
+      "range_width_pct": 9.86,
+      "change_24h_pct": -8.24,
+      "quote_volume_24h": 790495.4526,
+      "resistance": 0.7086,
+      "candle_open_ms": 1797294600000
+    }
+  ]
+}
