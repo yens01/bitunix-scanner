@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-15T06:26:09.259657+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SNDKUSDT",
+      "score": 77,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 87.58,
+      "reference_stop": 86.54,
+      "reference_target": 89.66,
+      "reference_rr": 2,
+      "risk_pct": 1.19,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 88.0,
+      "volume_ratio": 1.62,
+      "breakout_pct": 0.48,
+      "range_width_pct": 2.15,
+      "change_24h_pct": 2.69,
+      "quote_volume_24h": 70545985.559,
+      "resistance": 87.58,
+      "candle_open_ms": 1797314400000
+    },
+    {
+      "symbol": "MUUSDT",
+      "score": 69,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 753.86,
+      "reference_stop": 745.1,
+      "reference_target": 771.38,
+      "reference_rr": 2,
+      "risk_pct": 1.16,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 754.72,
+      "volume_ratio": 1.62,
+      "breakout_pct": 0.11,
+      "range_width_pct": 1.59,
+      "change_24h_pct": -0.02,
+      "quote_volume_24h": 13490157.3199,
+      "resistance": 753.86,
+      "candle_open_ms": 1797314400000
+    }
+  ]
+}
