@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-15T00:36:29.217296+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "XAUUSDT",
+      "score": 86,
+      "stage": "啟動",
+      "entry_status": "突破確認",
+      "entry_reason": "最新15m收盤站上前20根高點；仍需觀察能否守穩",
+      "reference_entry": 3675.64,
+      "reference_stop": 3657.0,
+      "reference_target": 3712.92,
+      "reference_rr": 2,
+      "risk_pct": 0.51,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 3687.68,
+      "volume_ratio": 3.0,
+      "breakout_pct": 0.33,
+      "range_width_pct": 0.51,
+      "change_24h_pct": -1.8,
+      "quote_volume_24h": 56038395.47131,
+      "resistance": 3675.64,
+      "candle_open_ms": 1797293700000
+    },
+    {
+      "symbol": "EWYUSDT",
+      "score": 70,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 141.47,
+      "reference_stop": 138.24,
+      "reference_target": 147.93,
+      "reference_rr": 2,
+      "risk_pct": 2.28,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 140.52,
+      "volume_ratio": 2.6,
+      "breakout_pct": -0.67,
+      "range_width_pct": 2.54,
+      "change_24h_pct": -1.94,
+      "quote_volume_24h": 11114244.0862,
+      "resistance": 141.47,
+      "candle_open_ms": 1797293700000
+    }
+  ]
+}
