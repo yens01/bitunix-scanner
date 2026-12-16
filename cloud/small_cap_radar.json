@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-16T16:41:07.851420+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SQQQUSDT",
+      "score": 97,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 50.14,
+      "volume_ratio": 5.46,
+      "breakout_pct": 0.78,
+      "range_width_pct": 2.92,
+      "change_24h_pct": 1.4,
+      "quote_volume_24h": 4942699.0576,
+      "resistance": 49.75,
+      "candle_open_ms": 1797437700000
+    },
+    {
+      "symbol": "QQQUSDT",
+      "score": 73,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 637.63,
+      "reference_stop": 628.78,
+      "reference_target": 655.33,
+      "reference_rr": 2,
+      "risk_pct": 1.39,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 629.94,
+      "volume_ratio": 2.85,
+      "breakout_pct": -1.21,
+      "range_width_pct": 1.41,
+      "change_24h_pct": -0.47,
+      "quote_volume_24h": 14415103.0046,
+      "resistance": 637.63,
+      "candle_open_ms": 1797437700000
+    }
+  ]
+}
