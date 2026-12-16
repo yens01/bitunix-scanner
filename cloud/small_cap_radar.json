@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-16T19:51:20.115446+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "BASEDUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.06205,
+      "volume_ratio": 8.11,
+      "breakout_pct": 14.29,
+      "range_width_pct": 11.32,
+      "change_24h_pct": 20.64,
+      "quote_volume_24h": 4714695.00277,
+      "resistance": 0.05429,
+      "candle_open_ms": 1797449400000
+    },
+    {
+      "symbol": "TQQQUSDT",
+      "score": 75,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 45.5,
+      "volume_ratio": 2.43,
+      "breakout_pct": 1.04,
+      "range_width_pct": 4.14,
+      "change_24h_pct": 3.33,
+      "quote_volume_24h": 7175396.2852,
+      "resistance": 45.03,
+      "candle_open_ms": 1797449400000
+    }
+  ]
+}
