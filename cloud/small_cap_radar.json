@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-16T10:56:13.713401+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "HYPEUSDT",
+      "score": 81,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 64.364,
+      "reference_stop": 63.3,
+      "reference_target": 66.492,
+      "reference_rr": 2,
+      "risk_pct": 1.65,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 63.987,
+      "volume_ratio": 9.17,
+      "breakout_pct": -0.59,
+      "range_width_pct": 2.89,
+      "change_24h_pct": 6.48,
+      "quote_volume_24h": 43266230.16348,
+      "resistance": 64.364,
+      "candle_open_ms": 1797417000000
+    },
+    {
+      "symbol": "CLUSDT",
+      "score": 69,
+      "stage": "潛伏",
+      "entry_status": "等待回踩",
+      "entry_reason": "價格回測先前壓力；需再次確認支撐",
+      "reference_entry": 76.44,
+      "reference_stop": 75.76,
+      "reference_target": 77.8,
+      "reference_rr": 2,
+      "risk_pct": 0.89,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 76.41,
+      "volume_ratio": 1.82,
+      "breakout_pct": -0.04,
+      "range_width_pct": 0.9,
+      "change_24h_pct": 0.25,
+      "quote_volume_24h": 12234168.137,
+      "resistance": 76.44,
+      "candle_open_ms": 1797417000000
+    }
+  ]
+}
