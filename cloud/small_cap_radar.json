@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-16T00:01:24.088285+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SPYUSDT",
+      "score": 60,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 696.06,
+      "reference_stop": 688.43,
+      "reference_target": 711.32,
+      "reference_rr": 2,
+      "risk_pct": 1.1,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 688.74,
+      "volume_ratio": 1.76,
+      "breakout_pct": -1.05,
+      "range_width_pct": 1.02,
+      "change_24h_pct": -1.77,
+      "quote_volume_24h": 7476670.6666,
+      "resistance": 696.06,
+      "candle_open_ms": 1797378300000
+    }
+  ]
+}
