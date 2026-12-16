@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-16T16:51:12.804047+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "SAMSUNGUSDT",
+      "score": 76,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 131.24,
+      "reference_stop": 128.56,
+      "reference_target": 136.6,
+      "reference_rr": 2,
+      "risk_pct": 2.04,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 130.54,
+      "volume_ratio": 2.44,
+      "breakout_pct": -0.53,
+      "range_width_pct": 2.08,
+      "change_24h_pct": 1.43,
+      "quote_volume_24h": 4529676.3274,
+      "resistance": 131.24,
+      "candle_open_ms": 1797438600000
+    }
+  ]
+}
