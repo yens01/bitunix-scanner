@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-16T18:11:17.215370+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "WLDUSDT",
+      "score": 89,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.1999,
+      "volume_ratio": 15.31,
+      "breakout_pct": 5.27,
+      "range_width_pct": 4.34,
+      "change_24h_pct": 3.35,
+      "quote_volume_24h": 6106851.5564,
+      "resistance": 0.1899,
+      "candle_open_ms": 1797443100000
+    },
+    {
+      "symbol": "CLUSDT",
+      "score": 69,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 78.11,
+      "reference_stop": 77.61,
+      "reference_target": 79.11,
+      "reference_rr": 2,
+      "risk_pct": 0.64,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 78.04,
+      "volume_ratio": 1.8,
+      "breakout_pct": -0.09,
+      "range_width_pct": 1.42,
+      "change_24h_pct": 3.14,
+      "quote_volume_24h": 11360432.739,
+      "resistance": 78.11,
+      "candle_open_ms": 1797443100000
+    }
+  ]
+}
