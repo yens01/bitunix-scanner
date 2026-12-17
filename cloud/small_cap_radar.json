@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-17T05:51:33.205307+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ENAUSDT",
+      "score": 87,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.10813,
+      "volume_ratio": 2.94,
+      "breakout_pct": 1.13,
+      "range_width_pct": 7.46,
+      "change_24h_pct": 11.73,
+      "quote_volume_24h": 13296905.31008,
+      "resistance": 0.10692,
+      "candle_open_ms": 1797485400000
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "score": 74,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.8167,
+      "volume_ratio": 2.34,
+      "breakout_pct": 0.59,
+      "range_width_pct": 4.87,
+      "change_24h_pct": 0.2,
+      "quote_volume_24h": 5700632.706728,
+      "resistance": 0.8119,
+      "candle_open_ms": 1797485400000
+    }
+  ]
+}
