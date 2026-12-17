@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-17T20:01:21.355006+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "ALGOUSDT",
+      "score": 82,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.10482,
+      "volume_ratio": 4.13,
+      "breakout_pct": 0.85,
+      "range_width_pct": 7.13,
+      "change_24h_pct": 9.69,
+      "quote_volume_24h": 4868640.139736,
+      "resistance": 0.10394,
+      "candle_open_ms": 1797536700000
+    },
+    {
+      "symbol": "AEROUSDT",
+      "score": 77,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.351,
+      "volume_ratio": 3.11,
+      "breakout_pct": 1.27,
+      "range_width_pct": 4.33,
+      "change_24h_pct": 8.4,
+      "quote_volume_24h": 897787.53039,
+      "resistance": 0.3466,
+      "candle_open_ms": 1797536700000
+    }
+  ]
+}
