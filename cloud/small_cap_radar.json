@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-17T18:56:36.612128+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "PUMPFUNUSDT",
+      "score": 80,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.002604,
+      "volume_ratio": 3.77,
+      "breakout_pct": 0.77,
+      "range_width_pct": 2.91,
+      "change_24h_pct": 10.35,
+      "quote_volume_24h": 3329298.377513,
+      "resistance": 0.002584,
+      "candle_open_ms": 1797532200000
+    },
+    {
+      "symbol": "USELESSUSDT",
+      "score": 80,
+      "stage": "突破延續",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.09268,
+      "volume_ratio": 3.64,
+      "breakout_pct": 1.78,
+      "range_width_pct": 8.28,
+      "change_24h_pct": 20.53,
+      "quote_volume_24h": 1167855.17577,
+      "resistance": 0.09106,
+      "candle_open_ms": 1797532200000
+    }
+  ]
+}
