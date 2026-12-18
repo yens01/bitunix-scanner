@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-18T06:56:41.154441+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "MMTUSDT",
+      "score": 99,
+      "stage": "爆發初期",
+      "entry_status": "觀察突破回測",
+      "entry_reason": "已收盤突破整理區；等待回踩與量價確認",
+      "reference_entry": null,
+      "reference_stop": null,
+      "reference_target": null,
+      "reference_rr": null,
+      "risk_pct": null,
+      "plan_note": "僅供觀察，不追高；確認滑價與流動性",
+      "last_closed_price": 0.1398,
+      "volume_ratio": 11.42,
+      "breakout_pct": 0.72,
+      "range_width_pct": 7.02,
+      "change_24h_pct": 20.83,
+      "quote_volume_24h": 1735089.8256,
+      "resistance": 0.1388,
+      "candle_open_ms": 1797575400000
+    },
+    {
+      "symbol": "SAMSUNGUSDT",
+      "score": 62,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 134.16,
+      "reference_stop": 131.36,
+      "reference_target": 139.76,
+      "reference_rr": 2,
+      "risk_pct": 2.09,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 132.58,
+      "volume_ratio": 1.93,
+      "breakout_pct": -1.18,
+      "range_width_pct": 2.13,
+      "change_24h_pct": -0.57,
+      "quote_volume_24h": 5901324.138,
+      "resistance": 134.16,
+      "candle_open_ms": 1797575400000
+    }
+  ]
+}
