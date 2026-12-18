@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-18T06:06:29.920755+00:00",
+  "disclaimer": "heuristic watchlist; no live orders; not a probability",
+  "candidates": [
+    {
+      "symbol": "TAOUSDT",
+      "score": 89,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 161.79,
+      "reference_stop": 158.49,
+      "reference_target": 168.39,
+      "reference_rr": 2,
+      "risk_pct": 2.04,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 159.91,
+      "volume_ratio": 4.46,
+      "breakout_pct": -1.16,
+      "range_width_pct": 2.15,
+      "change_24h_pct": 1.95,
+      "quote_volume_24h": 8908147.95829,
+      "resistance": 161.79,
+      "candle_open_ms": 1797572700000
+    },
+    {
+      "symbol": "XAUTUSDT",
+      "score": 69,
+      "stage": "潛伏",
+      "entry_status": "等待突破",
+      "entry_reason": "尚未收盤站上前20根壓力",
+      "reference_entry": 3697.64,
+      "reference_stop": 3655.6,
+      "reference_target": 3781.72,
+      "reference_rr": 2,
+      "risk_pct": 1.14,
+      "plan_note": "僅供突破後評估；非立即買入",
+      "last_closed_price": 3657.72,
+      "volume_ratio": 2.46,
+      "breakout_pct": -1.08,
+      "range_width_pct": 1.15,
+      "change_24h_pct": -0.15,
+      "quote_volume_24h": 5687528.84025,
+      "resistance": 3697.64,
+      "candle_open_ms": 1797572700000
+    }
+  ]
+}
